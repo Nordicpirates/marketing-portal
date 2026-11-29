@@ -1,40 +1,68 @@
 {
- "generated_at": "2026-11-28",
+ "generated_at": "2026-11-29",
  "launch_date": "2026-10-06",
  "ks_launch_date": "2026-11-03",
  "ks_goal_sek": 10948,
  "sources": {
   "signups": {
-   "as_of": "2026-11-28",
-   "pulled": "2026-11-28"
+   "as_of": "2026-11-29",
+   "pulled": "2026-11-29"
   },
   "ga": {
-   "as_of": "2026-11-28",
-   "pulled": "2026-11-28"
+   "as_of": "2026-11-29",
+   "pulled": "2026-11-29"
   },
   "ads": {
    "as_of": "2026-11-03",
-   "pulled": "2026-11-28"
+   "pulled": "2026-11-29"
   },
   "ks_ads": {
    "as_of": "2026-11-20",
-   "pulled": "2026-11-28"
+   "pulled": "2026-11-29"
   },
   "ks_followers": {
    "as_of": "2026-11-03",
-   "pulled": "2026-11-28",
+   "pulled": "2026-11-29",
    "note": "Kickstarter shows backers instead of followers since the launch on 2026-11-03"
   },
   "ks_campaign": {
    "as_of": "2026-11-28",
-   "pulled": "2026-11-28"
+   "pulled": "2026-11-29"
   },
   "ks_pageviews": {
    "as_of": "2026-10-23",
-   "pulled": "2026-11-28"
+   "pulled": "2026-11-29"
   }
  },
  "days": [
+  {
+   "date": "2026-11-29",
+   "signups": 0,
+   "waitlist_total": 797,
+   "waitlist_blacklisted": 44,
+   "ks_followers": null,
+   "ks_pageviews": null,
+   "ks_ga_sessions": 2,
+   "ga_sessions": 1,
+   "ga_users": 1,
+   "avg_session_sec": 25,
+   "ad_spend_sek": null,
+   "ad_clicks": null,
+   "ks_backers": null,
+   "ks_pledged_sek": null,
+   "ks_pct_funded": null,
+   "ks_ad_spend_sek": null,
+   "ks_ad_clicks": null,
+   "film_starts": 0,
+   "film_completes": 0,
+   "reel_starts": 0,
+   "reel_completes": 0,
+   "demo_starts": 0,
+   "demo_completes": 0,
+   "demo_star_clicks": 0,
+   "provisional": true,
+   "partial": true
+  },
   {
    "date": "2026-11-28",
    "signups": 0,
@@ -42,10 +70,10 @@
    "waitlist_blacklisted": 44,
    "ks_followers": null,
    "ks_pageviews": null,
-   "ks_ga_sessions": 5,
-   "ga_sessions": 0,
-   "ga_users": 0,
-   "avg_session_sec": null,
+   "ks_ga_sessions": 8,
+   "ga_sessions": 3,
+   "ga_users": 2,
+   "avg_session_sec": 93,
    "ad_spend_sek": null,
    "ad_clicks": null,
    "ks_backers": 254,
@@ -59,9 +87,7 @@
    "reel_completes": 0,
    "demo_starts": 0,
    "demo_completes": 0,
-   "demo_star_clicks": 0,
-   "provisional": true,
-   "partial": true
+   "demo_star_clicks": 0
   },
   {
    "date": "2026-11-27",
@@ -1555,7 +1581,7 @@
   {
    "source": "(direct)",
    "medium": "(none)",
-   "sessions": 111
+   "sessions": 112
   },
   {
    "source": "ig",
@@ -1625,7 +1651,12 @@
   {
    "source": "n5sq0.r.bh.d.sendibt3.com",
    "medium": "referral",
-   "sessions": 8
+   "sessions": 10
+  },
+  {
+   "source": "ig",
+   "medium": "social",
+   "sessions": 7
   },
   {
    "source": "kickstarter.com",
@@ -1635,11 +1666,6 @@
   {
    "source": "bing",
    "medium": "organic",
-   "sessions": 6
-  },
-  {
-   "source": "ig",
-   "medium": "social",
    "sessions": 6
   },
   {
