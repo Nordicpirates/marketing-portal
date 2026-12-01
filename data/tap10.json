@@ -1,48 +1,48 @@
 {
- "generated_at": "2026-11-30",
+ "generated_at": "2026-12-01",
  "launch_date": "2026-10-06",
  "ks_launch_date": "2026-11-03",
  "ks_goal_sek": 10948,
  "sources": {
   "signups": {
-   "as_of": "2026-11-30",
-   "pulled": "2026-11-30"
+   "as_of": "2026-12-01",
+   "pulled": "2026-12-01"
   },
   "ga": {
-   "as_of": "2026-11-30",
-   "pulled": "2026-11-30"
+   "as_of": "2026-12-01",
+   "pulled": "2026-12-01"
   },
   "ads": {
    "as_of": "2026-11-03",
-   "pulled": "2026-11-30"
+   "pulled": "2026-12-01"
   },
   "ks_ads": {
    "as_of": "2026-11-20",
-   "pulled": "2026-11-30"
+   "pulled": "2026-12-01"
   },
   "ks_followers": {
    "as_of": "2026-11-03",
-   "pulled": "2026-11-30",
+   "pulled": "2026-12-01",
    "note": "Kickstarter shows backers instead of followers since the launch on 2026-11-03"
   },
   "ks_campaign": {
    "as_of": "2026-11-28",
-   "pulled": "2026-11-30"
+   "pulled": "2026-12-01"
   },
   "ks_pageviews": {
    "as_of": "2026-10-23",
-   "pulled": "2026-11-30"
+   "pulled": "2026-12-01"
   }
  },
  "days": [
   {
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "signups": 0,
-   "waitlist_total": 797,
-   "waitlist_blacklisted": 44,
+   "waitlist_total": 796,
+   "waitlist_blacklisted": 45,
    "ks_followers": null,
    "ks_pageviews": null,
-   "ks_ga_sessions": 1,
+   "ks_ga_sessions": 4,
    "ga_sessions": 0,
    "ga_users": 0,
    "avg_session_sec": null,
@@ -64,10 +64,36 @@
    "partial": true
   },
   {
+   "date": "2026-11-30",
+   "signups": 0,
+   "waitlist_total": 796,
+   "waitlist_blacklisted": 45,
+   "ks_followers": null,
+   "ks_pageviews": null,
+   "ks_ga_sessions": 16,
+   "ga_sessions": 3,
+   "ga_users": 3,
+   "avg_session_sec": 13,
+   "ad_spend_sek": null,
+   "ad_clicks": null,
+   "ks_backers": null,
+   "ks_pledged_sek": null,
+   "ks_pct_funded": null,
+   "ks_ad_spend_sek": null,
+   "ks_ad_clicks": null,
+   "film_starts": 0,
+   "film_completes": 0,
+   "reel_starts": 0,
+   "reel_completes": 0,
+   "demo_starts": 0,
+   "demo_completes": 0,
+   "demo_star_clicks": 0
+  },
+  {
    "date": "2026-11-29",
    "signups": 0,
-   "waitlist_total": 797,
-   "waitlist_blacklisted": 44,
+   "waitlist_total": 796,
+   "waitlist_blacklisted": 45,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 5,
@@ -92,8 +118,8 @@
   {
    "date": "2026-11-28",
    "signups": 0,
-   "waitlist_total": 797,
-   "waitlist_blacklisted": 44,
+   "waitlist_total": 796,
+   "waitlist_blacklisted": 45,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 8,
@@ -118,8 +144,8 @@
   {
    "date": "2026-11-27",
    "signups": 1,
-   "waitlist_total": 797,
-   "waitlist_blacklisted": 44,
+   "waitlist_total": 796,
+   "waitlist_blacklisted": 45,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 13,
@@ -144,8 +170,8 @@
   {
    "date": "2026-11-26",
    "signups": 0,
-   "waitlist_total": 796,
-   "waitlist_blacklisted": 44,
+   "waitlist_total": 795,
+   "waitlist_blacklisted": 45,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 16,
@@ -170,8 +196,8 @@
   {
    "date": "2026-11-25",
    "signups": 0,
-   "waitlist_total": 796,
-   "waitlist_blacklisted": 44,
+   "waitlist_total": 795,
+   "waitlist_blacklisted": 45,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 50,
@@ -196,8 +222,8 @@
   {
    "date": "2026-11-24",
    "signups": 3,
-   "waitlist_total": 796,
-   "waitlist_blacklisted": 44,
+   "waitlist_total": 795,
+   "waitlist_blacklisted": 45,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 6,
@@ -222,8 +248,8 @@
   {
    "date": "2026-11-23",
    "signups": 0,
-   "waitlist_total": 793,
-   "waitlist_blacklisted": 44,
+   "waitlist_total": 792,
+   "waitlist_blacklisted": 45,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 23,
@@ -248,8 +274,8 @@
   {
    "date": "2026-11-22",
    "signups": 0,
-   "waitlist_total": 793,
-   "waitlist_blacklisted": 44,
+   "waitlist_total": 792,
+   "waitlist_blacklisted": 45,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 16,
@@ -274,8 +300,8 @@
   {
    "date": "2026-11-21",
    "signups": 0,
-   "waitlist_total": 793,
-   "waitlist_blacklisted": 44,
+   "waitlist_total": 792,
+   "waitlist_blacklisted": 45,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 11,
@@ -300,8 +326,8 @@
   {
    "date": "2026-11-20",
    "signups": 0,
-   "waitlist_total": 793,
-   "waitlist_blacklisted": 44,
+   "waitlist_total": 792,
+   "waitlist_blacklisted": 45,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 78,
@@ -326,8 +352,8 @@
   {
    "date": "2026-11-19",
    "signups": 0,
-   "waitlist_total": 793,
-   "waitlist_blacklisted": 44,
+   "waitlist_total": 792,
+   "waitlist_blacklisted": 45,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 88,
@@ -352,8 +378,8 @@
   {
    "date": "2026-11-18",
    "signups": 0,
-   "waitlist_total": 793,
-   "waitlist_blacklisted": 44,
+   "waitlist_total": 792,
+   "waitlist_blacklisted": 45,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 36,
@@ -378,8 +404,8 @@
   {
    "date": "2026-11-17",
    "signups": 0,
-   "waitlist_total": 793,
-   "waitlist_blacklisted": 44,
+   "waitlist_total": 792,
+   "waitlist_blacklisted": 45,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 46,
@@ -404,8 +430,8 @@
   {
    "date": "2026-11-16",
    "signups": 0,
-   "waitlist_total": 793,
-   "waitlist_blacklisted": 44,
+   "waitlist_total": 792,
+   "waitlist_blacklisted": 45,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 53,
@@ -430,8 +456,8 @@
   {
    "date": "2026-11-15",
    "signups": 0,
-   "waitlist_total": 793,
-   "waitlist_blacklisted": 44,
+   "waitlist_total": 792,
+   "waitlist_blacklisted": 45,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 59,
@@ -456,8 +482,8 @@
   {
    "date": "2026-11-14",
    "signups": 0,
-   "waitlist_total": 793,
-   "waitlist_blacklisted": 44,
+   "waitlist_total": 792,
+   "waitlist_blacklisted": 45,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 66,
@@ -482,8 +508,8 @@
   {
    "date": "2026-11-13",
    "signups": 0,
-   "waitlist_total": 793,
-   "waitlist_blacklisted": 44,
+   "waitlist_total": 792,
+   "waitlist_blacklisted": 45,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 59,
@@ -508,8 +534,8 @@
   {
    "date": "2026-11-12",
    "signups": 0,
-   "waitlist_total": 793,
-   "waitlist_blacklisted": 44,
+   "waitlist_total": 792,
+   "waitlist_blacklisted": 45,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 61,
@@ -534,8 +560,8 @@
   {
    "date": "2026-11-11",
    "signups": 0,
-   "waitlist_total": 793,
-   "waitlist_blacklisted": 44,
+   "waitlist_total": 792,
+   "waitlist_blacklisted": 45,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 72,
@@ -560,8 +586,8 @@
   {
    "date": "2026-11-10",
    "signups": 0,
-   "waitlist_total": 793,
-   "waitlist_blacklisted": 44,
+   "waitlist_total": 792,
+   "waitlist_blacklisted": 45,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 71,
@@ -586,8 +612,8 @@
   {
    "date": "2026-11-09",
    "signups": 0,
-   "waitlist_total": 793,
-   "waitlist_blacklisted": 44,
+   "waitlist_total": 792,
+   "waitlist_blacklisted": 45,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 58,
@@ -612,8 +638,8 @@
   {
    "date": "2026-11-08",
    "signups": 0,
-   "waitlist_total": 793,
-   "waitlist_blacklisted": 44,
+   "waitlist_total": 792,
+   "waitlist_blacklisted": 45,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 52,
@@ -638,8 +664,8 @@
   {
    "date": "2026-11-07",
    "signups": 0,
-   "waitlist_total": 793,
-   "waitlist_blacklisted": 44,
+   "waitlist_total": 792,
+   "waitlist_blacklisted": 45,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 59,
@@ -664,8 +690,8 @@
   {
    "date": "2026-11-06",
    "signups": 0,
-   "waitlist_total": 793,
-   "waitlist_blacklisted": 44,
+   "waitlist_total": 792,
+   "waitlist_blacklisted": 45,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 81,
@@ -690,8 +716,8 @@
   {
    "date": "2026-11-05",
    "signups": 0,
-   "waitlist_total": 793,
-   "waitlist_blacklisted": 44,
+   "waitlist_total": 792,
+   "waitlist_blacklisted": 45,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 154,
@@ -716,8 +742,8 @@
   {
    "date": "2026-11-04",
    "signups": 0,
-   "waitlist_total": 793,
-   "waitlist_blacklisted": 44,
+   "waitlist_total": 792,
+   "waitlist_blacklisted": 45,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 313,
@@ -742,8 +768,8 @@
   {
    "date": "2026-11-03",
    "signups": 27,
-   "waitlist_total": 793,
-   "waitlist_blacklisted": 44,
+   "waitlist_total": 792,
+   "waitlist_blacklisted": 45,
    "ks_followers": 293,
    "ks_pageviews": null,
    "ks_ga_sessions": 303,
@@ -768,8 +794,8 @@
   {
    "date": "2026-11-02",
    "signups": 25,
-   "waitlist_total": 767,
-   "waitlist_blacklisted": 43,
+   "waitlist_total": 766,
+   "waitlist_blacklisted": 44,
    "ks_followers": 288,
    "ks_pageviews": null,
    "ks_ga_sessions": 12,
@@ -794,8 +820,8 @@
   {
    "date": "2026-11-01",
    "signups": 34,
-   "waitlist_total": 743,
-   "waitlist_blacklisted": 42,
+   "waitlist_total": 742,
+   "waitlist_blacklisted": 43,
    "ks_followers": 286,
    "ks_pageviews": null,
    "ks_ga_sessions": 7,
@@ -820,8 +846,8 @@
   {
    "date": "2026-10-31",
    "signups": 32,
-   "waitlist_total": 711,
-   "waitlist_blacklisted": 40,
+   "waitlist_total": 710,
+   "waitlist_blacklisted": 41,
    "ks_followers": 283,
    "ks_pageviews": null,
    "ks_ga_sessions": 5,
@@ -846,8 +872,8 @@
   {
    "date": "2026-10-30",
    "signups": 32,
-   "waitlist_total": 682,
-   "waitlist_blacklisted": 37,
+   "waitlist_total": 681,
+   "waitlist_blacklisted": 38,
    "ks_followers": 282,
    "ks_pageviews": null,
    "ks_ga_sessions": 4,
@@ -872,8 +898,8 @@
   {
    "date": "2026-10-29",
    "signups": 20,
-   "waitlist_total": 650,
-   "waitlist_blacklisted": 37,
+   "waitlist_total": 649,
+   "waitlist_blacklisted": 38,
    "ks_followers": 282,
    "ks_pageviews": null,
    "ks_ga_sessions": 8,
@@ -898,8 +924,8 @@
   {
    "date": "2026-10-28",
    "signups": 18,
-   "waitlist_total": 630,
-   "waitlist_blacklisted": 37,
+   "waitlist_total": 629,
+   "waitlist_blacklisted": 38,
    "ks_followers": 280,
    "ks_pageviews": null,
    "ks_ga_sessions": 10,
@@ -924,8 +950,8 @@
   {
    "date": "2026-10-27",
    "signups": 21,
-   "waitlist_total": 612,
-   "waitlist_blacklisted": 37,
+   "waitlist_total": 611,
+   "waitlist_blacklisted": 38,
    "ks_followers": 279,
    "ks_pageviews": null,
    "ks_ga_sessions": 11,
@@ -950,8 +976,8 @@
   {
    "date": "2026-10-26",
    "signups": 20,
-   "waitlist_total": 592,
-   "waitlist_blacklisted": 36,
+   "waitlist_total": 591,
+   "waitlist_blacklisted": 37,
    "ks_followers": 276,
    "ks_pageviews": null,
    "ks_ga_sessions": 7,
@@ -976,8 +1002,8 @@
   {
    "date": "2026-10-25",
    "signups": 48,
-   "waitlist_total": 574,
-   "waitlist_blacklisted": 34,
+   "waitlist_total": 573,
+   "waitlist_blacklisted": 35,
    "ks_followers": 270,
    "ks_pageviews": null,
    "ks_ga_sessions": 9,
@@ -1607,17 +1633,17 @@
   {
    "source": "(direct)",
    "medium": "(none)",
-   "sessions": 112
+   "sessions": 113
+  },
+  {
+   "source": "google",
+   "medium": "organic",
+   "sessions": 89
   },
   {
    "source": "ig",
    "medium": "Instagram_Reels",
    "sessions": 89
-  },
-  {
-   "source": "google",
-   "medium": "organic",
-   "sessions": 88
   },
   {
    "source": "ig",
@@ -1670,12 +1696,12 @@
    "sessions": 14
   },
   {
-   "source": "m.facebook.com",
+   "source": "n5sq0.r.bh.d.sendibt3.com",
    "medium": "referral",
-   "sessions": 10
+   "sessions": 11
   },
   {
-   "source": "n5sq0.r.bh.d.sendibt3.com",
+   "source": "m.facebook.com",
    "medium": "referral",
    "sessions": 10
   },
