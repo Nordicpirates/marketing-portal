@@ -446,10 +446,10 @@
    "days_total": 7
   },
   "30d": {
-   "orders": 153,
-   "sales_usd": 5740.78,
-   "sales_eur": 5315.06,
-   "days_covered": 21,
+   "orders": 146,
+   "sales_usd": 5506.13,
+   "sales_eur": 5097.81,
+   "days_covered": 20,
    "days_total": 30
   },
   "thismonth": {
@@ -457,7 +457,7 @@
    "sales_usd": null,
    "sales_eur": null,
    "days_covered": 0,
-   "days_total": 4
+   "days_total": 5
   },
   "90d": {
    "orders": 362,
@@ -479,5 +479,5 @@
   "spapi": 0,
   "sheet": 61
  },
- "sheet_read_at": "2026-12-05T05:16:38+00:00"
+ "sheet_read_at": "2026-12-06T05:15:19+00:00"
 }
