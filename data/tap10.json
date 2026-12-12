@@ -1,45 +1,45 @@
 {
- "generated_at": "2026-12-11",
+ "generated_at": "2026-12-12",
  "launch_date": "2026-10-06",
  "ks_launch_date": "2026-11-03",
  "ks_goal_sek": 10948,
  "sources": {
   "signups": {
-   "as_of": "2026-12-11",
-   "pulled": "2026-12-11"
+   "as_of": "2026-12-12",
+   "pulled": "2026-12-12"
   },
   "ga": {
-   "as_of": "2026-12-11",
-   "pulled": "2026-12-11"
+   "as_of": "2026-12-12",
+   "pulled": "2026-12-12"
   },
   "ads": {
    "as_of": "2026-11-03",
-   "pulled": "2026-12-11"
+   "pulled": "2026-12-12"
   },
   "ks_ads": {
    "as_of": "2026-11-20",
-   "pulled": "2026-12-11"
+   "pulled": "2026-12-12"
   },
   "ks_followers": {
    "as_of": "2026-11-03",
-   "pulled": "2026-12-11",
+   "pulled": "2026-12-12",
    "note": "Kickstarter shows backers instead of followers since the launch on 2026-11-03"
   },
   "ks_campaign": {
    "as_of": "2026-11-28",
-   "pulled": "2026-12-11"
+   "pulled": "2026-12-12"
   },
   "ks_pageviews": {
    "as_of": "2026-10-23",
-   "pulled": "2026-12-11"
+   "pulled": "2026-12-12"
   }
  },
  "days": [
   {
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "signups": 0,
-   "waitlist_total": 795,
-   "waitlist_blacklisted": 46,
+   "waitlist_total": 794,
+   "waitlist_blacklisted": 47,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 0,
@@ -64,10 +64,36 @@
    "partial": true
   },
   {
+   "date": "2026-12-11",
+   "signups": 0,
+   "waitlist_total": 794,
+   "waitlist_blacklisted": 47,
+   "ks_followers": null,
+   "ks_pageviews": null,
+   "ks_ga_sessions": 0,
+   "ga_sessions": 1,
+   "ga_users": 1,
+   "avg_session_sec": 18,
+   "ad_spend_sek": null,
+   "ad_clicks": null,
+   "ks_backers": null,
+   "ks_pledged_sek": null,
+   "ks_pct_funded": null,
+   "ks_ad_spend_sek": null,
+   "ks_ad_clicks": null,
+   "film_starts": 0,
+   "film_completes": 0,
+   "reel_starts": 0,
+   "reel_completes": 0,
+   "demo_starts": 0,
+   "demo_completes": 0,
+   "demo_star_clicks": 0
+  },
+  {
    "date": "2026-12-10",
    "signups": 0,
-   "waitlist_total": 795,
-   "waitlist_blacklisted": 46,
+   "waitlist_total": 794,
+   "waitlist_blacklisted": 47,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 5,
@@ -92,8 +118,8 @@
   {
    "date": "2026-12-09",
    "signups": 0,
-   "waitlist_total": 795,
-   "waitlist_blacklisted": 46,
+   "waitlist_total": 794,
+   "waitlist_blacklisted": 47,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 5,
@@ -118,8 +144,8 @@
   {
    "date": "2026-12-08",
    "signups": 0,
-   "waitlist_total": 795,
-   "waitlist_blacklisted": 46,
+   "waitlist_total": 794,
+   "waitlist_blacklisted": 47,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 1,
@@ -144,8 +170,8 @@
   {
    "date": "2026-12-07",
    "signups": 0,
-   "waitlist_total": 795,
-   "waitlist_blacklisted": 46,
+   "waitlist_total": 794,
+   "waitlist_blacklisted": 47,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 2,
@@ -170,8 +196,8 @@
   {
    "date": "2026-12-06",
    "signups": 0,
-   "waitlist_total": 795,
-   "waitlist_blacklisted": 46,
+   "waitlist_total": 794,
+   "waitlist_blacklisted": 47,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 1,
@@ -196,8 +222,8 @@
   {
    "date": "2026-12-05",
    "signups": 0,
-   "waitlist_total": 795,
-   "waitlist_blacklisted": 46,
+   "waitlist_total": 794,
+   "waitlist_blacklisted": 47,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 3,
@@ -222,8 +248,8 @@
   {
    "date": "2026-12-04",
    "signups": 0,
-   "waitlist_total": 795,
-   "waitlist_blacklisted": 46,
+   "waitlist_total": 794,
+   "waitlist_blacklisted": 47,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 3,
@@ -248,8 +274,8 @@
   {
    "date": "2026-12-03",
    "signups": 0,
-   "waitlist_total": 795,
-   "waitlist_blacklisted": 46,
+   "waitlist_total": 794,
+   "waitlist_blacklisted": 47,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 2,
@@ -274,8 +300,8 @@
   {
    "date": "2026-12-02",
    "signups": 0,
-   "waitlist_total": 795,
-   "waitlist_blacklisted": 46,
+   "waitlist_total": 794,
+   "waitlist_blacklisted": 47,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 6,
@@ -300,8 +326,8 @@
   {
    "date": "2026-12-01",
    "signups": 0,
-   "waitlist_total": 795,
-   "waitlist_blacklisted": 46,
+   "waitlist_total": 794,
+   "waitlist_blacklisted": 47,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 14,
@@ -326,8 +352,8 @@
   {
    "date": "2026-11-30",
    "signups": 0,
-   "waitlist_total": 795,
-   "waitlist_blacklisted": 46,
+   "waitlist_total": 794,
+   "waitlist_blacklisted": 47,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 16,
@@ -352,8 +378,8 @@
   {
    "date": "2026-11-29",
    "signups": 0,
-   "waitlist_total": 795,
-   "waitlist_blacklisted": 46,
+   "waitlist_total": 794,
+   "waitlist_blacklisted": 47,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 5,
@@ -378,8 +404,8 @@
   {
    "date": "2026-11-28",
    "signups": 0,
-   "waitlist_total": 795,
-   "waitlist_blacklisted": 46,
+   "waitlist_total": 794,
+   "waitlist_blacklisted": 47,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 8,
@@ -404,8 +430,8 @@
   {
    "date": "2026-11-27",
    "signups": 1,
-   "waitlist_total": 795,
-   "waitlist_blacklisted": 46,
+   "waitlist_total": 794,
+   "waitlist_blacklisted": 47,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 13,
@@ -430,8 +456,8 @@
   {
    "date": "2026-11-26",
    "signups": 0,
-   "waitlist_total": 794,
-   "waitlist_blacklisted": 46,
+   "waitlist_total": 793,
+   "waitlist_blacklisted": 47,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 16,
@@ -456,8 +482,8 @@
   {
    "date": "2026-11-25",
    "signups": 0,
-   "waitlist_total": 794,
-   "waitlist_blacklisted": 46,
+   "waitlist_total": 793,
+   "waitlist_blacklisted": 47,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 50,
@@ -482,8 +508,8 @@
   {
    "date": "2026-11-24",
    "signups": 3,
-   "waitlist_total": 794,
-   "waitlist_blacklisted": 46,
+   "waitlist_total": 793,
+   "waitlist_blacklisted": 47,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 6,
@@ -508,8 +534,8 @@
   {
    "date": "2026-11-23",
    "signups": 0,
-   "waitlist_total": 791,
-   "waitlist_blacklisted": 46,
+   "waitlist_total": 790,
+   "waitlist_blacklisted": 47,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 23,
@@ -534,8 +560,8 @@
   {
    "date": "2026-11-22",
    "signups": 0,
-   "waitlist_total": 791,
-   "waitlist_blacklisted": 46,
+   "waitlist_total": 790,
+   "waitlist_blacklisted": 47,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 16,
@@ -560,8 +586,8 @@
   {
    "date": "2026-11-21",
    "signups": 0,
-   "waitlist_total": 791,
-   "waitlist_blacklisted": 46,
+   "waitlist_total": 790,
+   "waitlist_blacklisted": 47,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 11,
@@ -586,8 +612,8 @@
   {
    "date": "2026-11-20",
    "signups": 0,
-   "waitlist_total": 791,
-   "waitlist_blacklisted": 46,
+   "waitlist_total": 790,
+   "waitlist_blacklisted": 47,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 78,
@@ -612,8 +638,8 @@
   {
    "date": "2026-11-19",
    "signups": 0,
-   "waitlist_total": 791,
-   "waitlist_blacklisted": 46,
+   "waitlist_total": 790,
+   "waitlist_blacklisted": 47,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 88,
@@ -638,8 +664,8 @@
   {
    "date": "2026-11-18",
    "signups": 0,
-   "waitlist_total": 791,
-   "waitlist_blacklisted": 46,
+   "waitlist_total": 790,
+   "waitlist_blacklisted": 47,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 36,
@@ -664,8 +690,8 @@
   {
    "date": "2026-11-17",
    "signups": 0,
-   "waitlist_total": 791,
-   "waitlist_blacklisted": 46,
+   "waitlist_total": 790,
+   "waitlist_blacklisted": 47,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 46,
@@ -690,8 +716,8 @@
   {
    "date": "2026-11-16",
    "signups": 0,
-   "waitlist_total": 791,
-   "waitlist_blacklisted": 46,
+   "waitlist_total": 790,
+   "waitlist_blacklisted": 47,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 53,
@@ -716,8 +742,8 @@
   {
    "date": "2026-11-15",
    "signups": 0,
-   "waitlist_total": 791,
-   "waitlist_blacklisted": 46,
+   "waitlist_total": 790,
+   "waitlist_blacklisted": 47,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 59,
@@ -742,8 +768,8 @@
   {
    "date": "2026-11-14",
    "signups": 0,
-   "waitlist_total": 791,
-   "waitlist_blacklisted": 46,
+   "waitlist_total": 790,
+   "waitlist_blacklisted": 47,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 66,
@@ -768,8 +794,8 @@
   {
    "date": "2026-11-13",
    "signups": 0,
-   "waitlist_total": 791,
-   "waitlist_blacklisted": 46,
+   "waitlist_total": 790,
+   "waitlist_blacklisted": 47,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 59,
@@ -794,8 +820,8 @@
   {
    "date": "2026-11-12",
    "signups": 0,
-   "waitlist_total": 791,
-   "waitlist_blacklisted": 46,
+   "waitlist_total": 790,
+   "waitlist_blacklisted": 47,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 61,
@@ -820,8 +846,8 @@
   {
    "date": "2026-11-11",
    "signups": 0,
-   "waitlist_total": 791,
-   "waitlist_blacklisted": 46,
+   "waitlist_total": 790,
+   "waitlist_blacklisted": 47,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 72,
@@ -846,8 +872,8 @@
   {
    "date": "2026-11-10",
    "signups": 0,
-   "waitlist_total": 791,
-   "waitlist_blacklisted": 46,
+   "waitlist_total": 790,
+   "waitlist_blacklisted": 47,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 71,
@@ -872,8 +898,8 @@
   {
    "date": "2026-11-09",
    "signups": 0,
-   "waitlist_total": 791,
-   "waitlist_blacklisted": 46,
+   "waitlist_total": 790,
+   "waitlist_blacklisted": 47,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 58,
@@ -898,8 +924,8 @@
   {
    "date": "2026-11-08",
    "signups": 0,
-   "waitlist_total": 791,
-   "waitlist_blacklisted": 46,
+   "waitlist_total": 790,
+   "waitlist_blacklisted": 47,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 52,
@@ -924,8 +950,8 @@
   {
    "date": "2026-11-07",
    "signups": 0,
-   "waitlist_total": 791,
-   "waitlist_blacklisted": 46,
+   "waitlist_total": 790,
+   "waitlist_blacklisted": 47,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 59,
@@ -950,8 +976,8 @@
   {
    "date": "2026-11-06",
    "signups": 0,
-   "waitlist_total": 791,
-   "waitlist_blacklisted": 46,
+   "waitlist_total": 790,
+   "waitlist_blacklisted": 47,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 81,
@@ -976,8 +1002,8 @@
   {
    "date": "2026-11-05",
    "signups": 0,
-   "waitlist_total": 791,
-   "waitlist_blacklisted": 46,
+   "waitlist_total": 790,
+   "waitlist_blacklisted": 47,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 154,
@@ -1002,8 +1028,8 @@
   {
    "date": "2026-11-04",
    "signups": 0,
-   "waitlist_total": 791,
-   "waitlist_blacklisted": 46,
+   "waitlist_total": 790,
+   "waitlist_blacklisted": 47,
    "ks_followers": null,
    "ks_pageviews": null,
    "ks_ga_sessions": 313,
@@ -1028,8 +1054,8 @@
   {
    "date": "2026-11-03",
    "signups": 27,
-   "waitlist_total": 791,
-   "waitlist_blacklisted": 46,
+   "waitlist_total": 790,
+   "waitlist_blacklisted": 47,
    "ks_followers": 293,
    "ks_pageviews": null,
    "ks_ga_sessions": 303,
@@ -1054,8 +1080,8 @@
   {
    "date": "2026-11-02",
    "signups": 25,
-   "waitlist_total": 765,
-   "waitlist_blacklisted": 45,
+   "waitlist_total": 764,
+   "waitlist_blacklisted": 46,
    "ks_followers": 288,
    "ks_pageviews": null,
    "ks_ga_sessions": 12,
@@ -1080,8 +1106,8 @@
   {
    "date": "2026-11-01",
    "signups": 34,
-   "waitlist_total": 741,
-   "waitlist_blacklisted": 44,
+   "waitlist_total": 740,
+   "waitlist_blacklisted": 45,
    "ks_followers": 286,
    "ks_pageviews": null,
    "ks_ga_sessions": 7,
@@ -1106,8 +1132,8 @@
   {
    "date": "2026-10-31",
    "signups": 32,
-   "waitlist_total": 709,
-   "waitlist_blacklisted": 42,
+   "waitlist_total": 708,
+   "waitlist_blacklisted": 43,
    "ks_followers": 283,
    "ks_pageviews": null,
    "ks_ga_sessions": 5,
@@ -1132,8 +1158,8 @@
   {
    "date": "2026-10-30",
    "signups": 32,
-   "waitlist_total": 680,
-   "waitlist_blacklisted": 39,
+   "waitlist_total": 679,
+   "waitlist_blacklisted": 40,
    "ks_followers": 282,
    "ks_pageviews": null,
    "ks_ga_sessions": 4,
@@ -1158,8 +1184,8 @@
   {
    "date": "2026-10-29",
    "signups": 20,
-   "waitlist_total": 648,
-   "waitlist_blacklisted": 39,
+   "waitlist_total": 647,
+   "waitlist_blacklisted": 40,
    "ks_followers": 282,
    "ks_pageviews": null,
    "ks_ga_sessions": 8,
@@ -1184,8 +1210,8 @@
   {
    "date": "2026-10-28",
    "signups": 18,
-   "waitlist_total": 628,
-   "waitlist_blacklisted": 39,
+   "waitlist_total": 627,
+   "waitlist_blacklisted": 40,
    "ks_followers": 280,
    "ks_pageviews": null,
    "ks_ga_sessions": 10,
@@ -1210,8 +1236,8 @@
   {
    "date": "2026-10-27",
    "signups": 21,
-   "waitlist_total": 610,
-   "waitlist_blacklisted": 39,
+   "waitlist_total": 609,
+   "waitlist_blacklisted": 40,
    "ks_followers": 279,
    "ks_pageviews": null,
    "ks_ga_sessions": 11,
@@ -1236,8 +1262,8 @@
   {
    "date": "2026-10-26",
    "signups": 20,
-   "waitlist_total": 590,
-   "waitlist_blacklisted": 38,
+   "waitlist_total": 589,
+   "waitlist_blacklisted": 39,
    "ks_followers": 276,
    "ks_pageviews": null,
    "ks_ga_sessions": 7,
@@ -1262,8 +1288,8 @@
   {
    "date": "2026-10-25",
    "signups": 48,
-   "waitlist_total": 572,
-   "waitlist_blacklisted": 36,
+   "waitlist_total": 571,
+   "waitlist_blacklisted": 37,
    "ks_followers": 270,
    "ks_pageviews": null,
    "ks_ga_sessions": 9,
@@ -1288,8 +1314,8 @@
   {
    "date": "2026-10-24",
    "signups": 35,
-   "waitlist_total": 528,
-   "waitlist_blacklisted": 32,
+   "waitlist_total": 527,
+   "waitlist_blacklisted": 33,
    "ks_followers": 266,
    "ks_pageviews": null,
    "ks_ga_sessions": 5,
@@ -1314,8 +1340,8 @@
   {
    "date": "2026-10-23",
    "signups": 39,
-   "waitlist_total": 493,
-   "waitlist_blacklisted": 32,
+   "waitlist_total": 492,
+   "waitlist_blacklisted": 33,
    "ks_followers": 262,
    "ks_pageviews": 8,
    "ks_ga_sessions": 4,
@@ -1340,8 +1366,8 @@
   {
    "date": "2026-10-22",
    "signups": 38,
-   "waitlist_total": 458,
-   "waitlist_blacklisted": 28,
+   "waitlist_total": 457,
+   "waitlist_blacklisted": 29,
    "ks_followers": 260,
    "ks_pageviews": 25,
    "ks_ga_sessions": 1,
@@ -1366,8 +1392,8 @@
   {
    "date": "2026-10-21",
    "signups": 24,
-   "waitlist_total": 420,
-   "waitlist_blacklisted": 28,
+   "waitlist_total": 419,
+   "waitlist_blacklisted": 29,
    "ks_followers": 259,
    "ks_pageviews": 22,
    "ks_ga_sessions": 5,
@@ -1392,8 +1418,8 @@
   {
    "date": "2026-10-20",
    "signups": 23,
-   "waitlist_total": 402,
-   "waitlist_blacklisted": 22,
+   "waitlist_total": 401,
+   "waitlist_blacklisted": 23,
    "ks_followers": 257,
    "ks_pageviews": 17,
    "ks_ga_sessions": 3,
@@ -1418,8 +1444,8 @@
   {
    "date": "2026-10-19",
    "signups": 28,
-   "waitlist_total": 379,
-   "waitlist_blacklisted": 22,
+   "waitlist_total": 378,
+   "waitlist_blacklisted": 23,
    "ks_followers": 256,
    "ks_pageviews": 43,
    "ks_ga_sessions": 7,
@@ -1444,8 +1470,8 @@
   {
    "date": "2026-10-18",
    "signups": 29,
-   "waitlist_total": 352,
-   "waitlist_blacklisted": 21,
+   "waitlist_total": 351,
+   "waitlist_blacklisted": 22,
    "ks_followers": 253,
    "ks_pageviews": 21,
    "ks_ga_sessions": 6,
@@ -1470,8 +1496,8 @@
   {
    "date": "2026-10-17",
    "signups": 30,
-   "waitlist_total": 325,
-   "waitlist_blacklisted": 19,
+   "waitlist_total": 324,
+   "waitlist_blacklisted": 20,
    "ks_followers": 249,
    "ks_pageviews": 38,
    "ks_ga_sessions": 10,
@@ -1496,8 +1522,8 @@
   {
    "date": "2026-10-16",
    "signups": 48,
-   "waitlist_total": 297,
-   "waitlist_blacklisted": 17,
+   "waitlist_total": 296,
+   "waitlist_blacklisted": 18,
    "ks_followers": 229,
    "ks_pageviews": 113,
    "ks_ga_sessions": 27,
@@ -1522,8 +1548,8 @@
   {
    "date": "2026-10-15",
    "signups": 30,
-   "waitlist_total": 250,
-   "waitlist_blacklisted": 16,
+   "waitlist_total": 249,
+   "waitlist_blacklisted": 17,
    "ks_followers": 226,
    "ks_pageviews": 19,
    "ks_ga_sessions": 7,
@@ -1548,8 +1574,8 @@
   {
    "date": "2026-10-14",
    "signups": 51,
-   "waitlist_total": 221,
-   "waitlist_blacklisted": 15,
+   "waitlist_total": 220,
+   "waitlist_blacklisted": 16,
    "ks_followers": 222,
    "ks_pageviews": 47,
    "ks_ga_sessions": 12,
@@ -1574,8 +1600,8 @@
   {
    "date": "2026-10-13",
    "signups": 13,
-   "waitlist_total": 173,
-   "waitlist_blacklisted": 12,
+   "waitlist_total": 172,
+   "waitlist_blacklisted": 13,
    "ks_followers": 219,
    "ks_pageviews": 46,
    "ks_ga_sessions": 7,
@@ -1600,8 +1626,8 @@
   {
    "date": "2026-10-12",
    "signups": 27,
-   "waitlist_total": 161,
-   "waitlist_blacklisted": 11,
+   "waitlist_total": 160,
+   "waitlist_blacklisted": 12,
    "ks_followers": 219,
    "ks_pageviews": 18,
    "ks_ga_sessions": 3,
@@ -1626,8 +1652,8 @@
   {
    "date": "2026-10-11",
    "signups": 26,
-   "waitlist_total": 135,
-   "waitlist_blacklisted": 10,
+   "waitlist_total": 134,
+   "waitlist_blacklisted": 11,
    "ks_followers": 217,
    "ks_pageviews": 13,
    "ks_ga_sessions": 2,
@@ -1652,8 +1678,8 @@
   {
    "date": "2026-10-10",
    "signups": 24,
-   "waitlist_total": 114,
-   "waitlist_blacklisted": 5,
+   "waitlist_total": 113,
+   "waitlist_blacklisted": 6,
    "ks_followers": 215,
    "ks_pageviews": 25,
    "ks_ga_sessions": 8,
@@ -1996,6 +2022,11 @@
    "sessions": 3
   },
   {
+   "source": "chatgpt.com",
+   "medium": "ai-assistant",
+   "sessions": 2
+  },
+  {
    "source": "eventsmanager.facebook.com",
    "medium": "referral",
    "sessions": 2
@@ -2004,11 +2035,6 @@
    "source": "ig",
    "medium": "Others",
    "sessions": 2
-  },
-  {
-   "source": "chatgpt.com",
-   "medium": "ai-assistant",
-   "sessions": 1
   },
   {
    "source": "fb",
