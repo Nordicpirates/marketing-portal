@@ -6,11 +6,8 @@
    "pulled": "2026-12-14"
   },
   "meta": {
-   "as_of": null,
-   "pulled": null,
-   "last_as_of": "2026-12-12",
-   "text": "unavailable",
-   "note": "Meta could not be fetched on 2026-12-14: GATE has no working connection to the ad account. Meta figures are blank, not zero, and nothing older is reused. The last Meta pull covered up to 2026-12-12."
+   "as_of": "2026-12-13",
+   "pulled": "2026-12-14"
   },
   "gads": {
    "as_of": "2026-12-13",
@@ -45,8 +42,8 @@
    "pulled": "2026-12-14"
   },
   "roas_series": {
-   "as_of": "2026-12-12",
-   "pulled": "2026-12-13"
+   "as_of": "2026-12-13",
+   "pulled": "2026-12-14"
   },
   "fx": {
    "as_of": "2026-12-11",
@@ -98,8 +95,8 @@
   "gads_spend_sek": 0,
   "gads_roas": 0.0,
   "gads_conv": 0,
-  "meta_spend_sek": null,
-  "_note": "Meta gick inte att hämta 14 december: GATE saknar just nu kopplingen till annonskontot. Metas rutor står tomma, inte på noll, och blandad avkastning räknas inte utan Metas kostnad. Butiken tog in 1 460,33 EUR på 19 ordrar till och med 13 december."
+  "meta_spend_sek": 4330,
+  "_note": "Allt hämtat 14 december, läst 10 timmar efter dygnets slut. 13 december: Meta drog 4 330 kr och bokför 13 köp värda 10 767 kr, alltså 2,49 tillbaka enligt kontot. Butiken tog in 1 460,33 EUR på 19 ordrar, cirka 16 648 kr från ALLA kanaler. Metas anspråk är därmed 65 procent av hela kassan. Mätt mot riktiga pengar: 3,84 tillbaka per annonskrona."
  },
  "gads": {
   "live_since": "8 July",
@@ -355,11 +352,11 @@
  "channels_note": "Alla fem perioder är nyhämtade 26 september och täcker till och med 25 september. Google Ads är pausat sedan 12 september på Lucas beslut, så nollorna i Gårdagen och 7-dagars är avsiktliga och verifierade med en egen hämtning. Ordrar räknas exklusive annullerade och dygnet bryts vid svensk midnatt; metoden är kontrollerad mot två kända dygn (24 sep 4 ordrar/430,62 EUR och 23 sep 5/300,03) och stämde på öret. Metas dygn läses sex timmar efter stängning. Läs Metas avkastning som ett ANSPRÅK och den blandade som riktiga pengar. Sessions- och landningssidesiffrorna har ingen färsk källa i den här körningen och står kvar från tidigare - de är inte omhämtade 26 september.",
  "dashboard_status": [
   {
-   "icon": "🔄",
-   "title": "Butik och Google nyhämtade 14 december, Meta saknas",
+   "icon": "✅",
+   "title": "Alla siffror nyhämtade 14 december",
    "who": "Bengt",
-   "status": "queue",
-   "desc": "Butik och Google Ads är lästa samma morgon och täcker till och med 13 december, ordrar per land inräknade. Meta gick inte att hämta: GATE saknar just nu kopplingen till annonskontot. Metas rutor står tomma, inte på noll.",
+   "status": "done",
+   "desc": "Butik, Meta och Google Ads är lästa samma morgon och täcker till och med 13 december, ordrar per land inräknade. Googles nollor är verifierade med en egen hämtning, inte antagna.",
    "role": "freshness"
   },
   {
@@ -585,11 +582,11 @@
     "total_label": null
    },
    "meta": {
-    "spend_label": "Unavailable",
-    "spend_window": null,
-    "meta_roas": null,
-    "blended_mer": null,
-    "_note": "Meta gick inte att hämta 14 december: GATE saknar just nu kopplingen till annonskontot. Metas rutor står tomma, inte på noll, och blandad avkastning räknas inte utan Metas kostnad. Butiken tog in 9 280,94 EUR på 122 ordrar till och med 13 december.",
+    "spend_label": "25 071 kr",
+    "spend_window": "7-13 dec (Meta, hämtad 14 dec)",
+    "meta_roas": 2.61,
+    "blended_mer": 4.22,
+    "_note": "Meta 2026-12-07 till 2026-12-13, hämtat 14 december. 65 351 kr tillbaka på 25 071 kr satsat, 73 köp enligt kontot. Google hade ingen spend i fönstret. Blandad avkastning = butikens hela försäljning (105 803 kr) delad med Meta plus Google (25 071 kr). Metas egen siffra är ett anspråk; den blandade bygger på riktiga pengar och är den som ska styra beslut.",
     "blended_mer_total": null
    },
    "gads": {
@@ -797,12 +794,12 @@
     "total_label": "€34 810"
    },
    "meta": {
-    "spend_label": "Unavailable",
-    "spend_window": null,
-    "meta_roas": null,
-    "blended_mer": null,
-    "_note": "Meta gick inte att hämta 14 december: GATE saknar just nu kopplingen till annonskontot. Metas rutor står tomma, inte på noll, och blandad avkastning räknas inte utan Metas kostnad. Butiken tog in 31 363,90 EUR på 409 ordrar till och med 13 december.",
-    "blended_mer_total": null
+    "spend_label": "118 509 kr",
+    "spend_window": "14 nov-13 dec (Meta, hämtad 14 dec)",
+    "meta_roas": 1.8,
+    "blended_mer": 3.02,
+    "_note": "Meta 2026-11-14 till 2026-12-13, hämtat 14 december. 212 812 kr tillbaka på 118 509 kr satsat, 244 köp enligt kontot. Google hade ingen spend i fönstret. Blandad avkastning = butikens hela försäljning (357 548 kr) delad med Meta plus Google (118 509 kr). Metas egen siffra är ett anspråk; den blandade bygger på riktiga pengar och är den som ska styra beslut.",
+    "blended_mer_total": 3.35
    },
    "gads": {
     "spend_label": "0 kr",
@@ -1034,11 +1031,11 @@
     "total_label": null
    },
    "meta": {
-    "spend_label": "Unavailable",
-    "spend_window": null,
-    "meta_roas": null,
-    "blended_mer": null,
-    "_note": "Meta gick inte att hämta 14 december: GATE saknar just nu kopplingen till annonskontot. Metas rutor står tomma, inte på noll, och blandad avkastning räknas inte utan Metas kostnad. Butiken tog in 16 153,93 EUR på 208 ordrar till och med 13 december.",
+    "spend_label": "45 067 kr",
+    "spend_window": "1-13 dec (Meta, hämtad 14 dec)",
+    "meta_roas": 2.74,
+    "blended_mer": 4.09,
+    "_note": "Meta 2026-12-01 till 2026-12-13, hämtat 14 december. 123 389 kr tillbaka på 45 067 kr satsat, 133 köp enligt kontot. Google hade ingen spend i fönstret. Blandad avkastning = butikens hela försäljning (184 155 kr) delad med Meta plus Google (45 067 kr). Metas egen siffra är ett anspråk; den blandade bygger på riktiga pengar och är den som ska styra beslut.",
     "blended_mer_total": null
    },
    "gads": {
@@ -1240,12 +1237,12 @@
     "total_label": "€101 451"
    },
    "meta": {
-    "spend_label": "Unavailable",
-    "spend_window": null,
-    "meta_roas": null,
-    "blended_mer": null,
-    "_note": "Meta gick inte att hämta 14 december: GATE saknar just nu kopplingen till annonskontot. Metas rutor står tomma, inte på noll, och blandad avkastning räknas inte utan Metas kostnad. Butiken tog in 84 673,62 EUR på 1060 ordrar till och med 13 december. Google drog 4 660 kr.",
-    "blended_mer_total": null
+    "spend_label": "491 423 kr",
+    "spend_window": "15 sep-13 dec (Meta, hämtad 14 dec)",
+    "meta_roas": 1.08,
+    "blended_mer": 1.95,
+    "_note": "Meta 2026-09-15 till 2026-12-13, hämtat 14 december. 530 538 kr tillbaka på 491 423 kr satsat, 582 köp enligt kontot. Google drog 4 660 kr i fönstret. Blandad avkastning = butikens hela försäljning (965 279 kr) delad med Meta plus Google (496 083 kr). Metas egen siffra är ett anspråk; den blandade bygger på riktiga pengar och är den som ska styra beslut.",
+    "blended_mer_total": 2.33
    },
    "gads": {
     "spend_label": "4 660 kr",
@@ -1585,12 +1582,12 @@
     "total_label": null
    },
    "meta": {
-    "spend_label": "Unavailable",
-    "meta_roas": null,
-    "blended_mer": null,
+    "spend_label": "4 330 kr",
+    "meta_roas": 2.49,
+    "blended_mer": 3.84,
     "blended_mer_total": null,
-    "_note": "Meta gick inte att hämta 14 december: GATE saknar just nu kopplingen till annonskontot. Metas rutor står tomma, inte på noll, och blandad avkastning räknas inte utan Metas kostnad. Butiken tog in 1 460,33 EUR på 19 ordrar till och med 13 december.",
-    "spend_window": null
+    "_note": "Allt hämtat 14 december, läst 10 timmar efter dygnets slut. 13 december: Meta drog 4 330 kr och bokför 13 köp värda 10 767 kr, alltså 2,49 tillbaka enligt kontot. Butiken tog in 1 460,33 EUR på 19 ordrar, cirka 16 648 kr från ALLA kanaler. Metas anspråk är därmed 65 procent av hela kassan. Mätt mot riktiga pengar: 3,84 tillbaka per annonskrona.",
+    "spend_window": "13 dec (Meta, hämtad 14 dec)"
    },
    "gads": {
     "spend_label": "0 kr",
@@ -1768,9 +1765,9 @@
      "bridge": 0,
      "armarlo": 0,
      "meeples": 0,
-     "pts": -24,
+     "pts": -25,
      "zatu": 0,
-     "total": -24
+     "total": -25
     },
     "days": 0,
     "status": "critical",
@@ -1848,9 +1845,9 @@
      "bridge": 618,
      "armarlo": 145,
      "meeples": 0,
-     "pts": 742,
+     "pts": 741,
      "zatu": 36,
-     "total": 1541
+     "total": 1540
     },
     "days": 304,
     "status": "ok",
@@ -1871,9 +1868,9 @@
      "bridge": 0,
      "armarlo": 0,
      "meeples": 0,
-     "pts": 904,
+     "pts": 903,
      "zatu": 0,
-     "total": 904
+     "total": 903
     },
     "days": 468,
     "status": "ok",
@@ -2584,24 +2581,13 @@
    "spapi": 0,
    "sheet": 61
   },
-  "sheet_read_at": "2026-12-14T05:52:46+00:00"
+  "sheet_read_at": "2026-12-14T09:00:51+00:00"
  },
  "roas_series": {
-  "as_of": "2026-12-12",
+  "as_of": "2026-12-13",
   "sek_per_eur": 11.4,
   "note": "Per day, Stockholm time. Meta ROAS is the account's own attributed purchase value over spend. Blended = the store's whole Shopify revenue (all channels) over Meta spend; Google Ads has been paused since 12 Sep. SEK per EUR 11.4. Amazon joins the blended figure the day the sheet has a row for that date.",
   "days": [
-   {
-    "date": "2026-11-13",
-    "meta_spend_sek": 8086.74,
-    "meta_roas": 0.82,
-    "meta_purchases": 12,
-    "shopify_orders": 11,
-    "shopify_rev_eur": 742.82,
-    "amazon_rev_eur": 239.97,
-    "blended_mer": 1.05,
-    "blended_mer_total": 1.39
-   },
    {
     "date": "2026-11-14",
     "meta_spend_sek": 7176.54,
@@ -2901,7 +2887,7 @@
    },
    {
     "date": "2026-12-11",
-    "meta_spend_sek": 4532.79,
+    "meta_spend_sek": 4532.92,
     "meta_roas": 2.41,
     "meta_purchases": 13,
     "shopify_orders": 19,
@@ -2912,13 +2898,24 @@
    },
    {
     "date": "2026-12-12",
-    "meta_spend_sek": 3123.35,
+    "meta_spend_sek": 3123.72,
     "meta_roas": 4.11,
     "meta_purchases": 13,
     "shopify_orders": 18,
     "shopify_rev_eur": 1395.43,
     "amazon_rev_eur": null,
     "blended_mer": 5.09,
+    "blended_mer_total": null
+   },
+   {
+    "date": "2026-12-13",
+    "meta_spend_sek": 4330.1,
+    "meta_roas": 2.49,
+    "meta_purchases": 13,
+    "shopify_orders": 19,
+    "shopify_rev_eur": 1460.33,
+    "amazon_rev_eur": null,
+    "blended_mer": 3.84,
     "blended_mer_total": null
    }
   ]
