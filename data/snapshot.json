@@ -1,53 +1,53 @@
 {
- "generated_at": "2026-12-21",
+ "generated_at": "2026-12-22",
  "sources": {
   "shopify": {
-   "as_of": "2026-12-20",
-   "pulled": "2026-12-21"
+   "as_of": "2026-12-21",
+   "pulled": "2026-12-22"
   },
   "meta": {
-   "as_of": "2026-12-20",
-   "pulled": "2026-12-21"
+   "as_of": "2026-12-21",
+   "pulled": "2026-12-22"
   },
   "gads": {
-   "as_of": "2026-12-20",
-   "pulled": "2026-12-21"
+   "as_of": "2026-12-21",
+   "pulled": "2026-12-22"
   },
   "amazon": {
-   "as_of": "2026-12-17",
-   "pulled": "2026-12-21",
+   "as_of": "2026-12-20",
+   "pulled": "2026-12-22",
    "note": "typed into the sheet by hand from Seller Central, so the last row is as far as Amazon goes"
   },
   "sessions": {
-   "as_of": "2026-12-20",
-   "pulled": "2026-12-21",
+   "as_of": "2026-12-21",
+   "pulled": "2026-12-22",
    "note": "GA4 property 250338585: the only count that includes the landing pages"
   },
   "sessions_chart": {
-   "as_of": "2026-12-20",
-   "pulled": "2026-12-21"
+   "as_of": "2026-12-21",
+   "pulled": "2026-12-22"
   },
   "landing_pages": {
-   "as_of": "2026-12-20",
-   "pulled": "2026-12-21",
+   "as_of": "2026-12-21",
+   "pulled": "2026-12-22",
    "note": "GA4 property 250338585, sessions and purchases per landing page"
   },
   "channels": {
-   "as_of": "2026-12-20",
-   "pulled": "2026-12-21",
-   "note": "GA4 by channel 2026-11-21 to 2026-12-20; GA4 sees fewer purchases than Shopify"
+   "as_of": "2026-12-21",
+   "pulled": "2026-12-22",
+   "note": "GA4 by channel 2026-11-22 to 2026-12-21; GA4 sees fewer purchases than Shopify"
   },
   "inventory": {
-   "as_of": "2026-12-21",
-   "pulled": "2026-12-21"
+   "as_of": "2026-12-22",
+   "pulled": "2026-12-22"
   },
   "roas_series": {
-   "as_of": "2026-12-20",
-   "pulled": "2026-12-21"
+   "as_of": "2026-12-21",
+   "pulled": "2026-12-22"
   },
   "fx": {
-   "as_of": "2026-12-18",
-   "pulled": "2026-12-21"
+   "as_of": "2026-12-21",
+   "pulled": "2026-12-22"
   },
   "tracking": {
    "as_of": null,
@@ -65,13 +65,13 @@
    "note": "written when something changes, so no pull date applies"
   },
   "shopify_sessions": {
-   "as_of": "2026-12-20",
-   "pulled": "2026-12-21",
+   "as_of": "2026-12-21",
+   "pulled": "2026-12-22",
    "note": "Shopify's own sessions, storefront only, so the landing pages are not in it"
   },
   "buy_path": {
-   "as_of": "2026-12-20",
-   "pulled": "2026-12-21",
+   "as_of": "2026-12-21",
+   "pulled": "2026-12-22",
    "note": "Shopify orders by lp_arm, GA4 property 250338585 sessions by landing page"
   }
  },
@@ -85,22 +85,22 @@
   "link_gmc": "https://merchants.google.com"
  },
  "yesterday": {
-  "date": "2026-12-20",
-  "orders": 13,
-  "revenue_eur": 1013.86,
-  "revenue_sek": 11558,
+  "date": "2026-12-21",
+  "orders": 12,
+  "revenue_eur": 768.16,
+  "revenue_sek": 8757,
   "sessions": null,
-  "conversions": 13,
+  "conversions": 12,
   "gads_spend": null,
   "gads_spend_sek": 0,
   "gads_roas": 0.0,
   "gads_conv": 0,
-  "meta_spend_sek": 4304,
-  "_note": "Allt hämtat 21 december, läst 6 timmar efter dygnets slut. 20 december: Meta drog 4 304 kr och bokför 11 köp värda 8 236 kr, alltså 1,91 tillbaka enligt kontot. Butiken tog in 1 013,86 EUR på 13 ordrar, cirka 11 558 kr från ALLA kanaler. Metas anspråk är därmed 71 procent av hela kassan. Mätt mot riktiga pengar: 2,69 tillbaka per annonskrona."
+  "meta_spend_sek": 3332,
+  "_note": "Allt hämtat 22 december, läst 6 timmar efter dygnets slut. 21 december: Meta drog 3 332 kr och bokför 7 köp värda 7 121 kr, alltså 2,14 tillbaka enligt kontot. Butiken tog in 768,16 EUR på 12 ordrar, cirka 8 757 kr från ALLA kanaler. Metas anspråk är därmed 81 procent av hela kassan. Mätt mot riktiga pengar: 2,63 tillbaka per annonskrona."
  },
  "gads": {
   "live_since": "8 July",
-  "as_of": "20 December",
+  "as_of": "21 December",
   "note": "Nyhämtat 27 september. Alla kampanjer är pausade sedan 12 september på Lucas beslut, så nollorna efter det datumet är avsiktliga. Totalen nedan är facit för 8 juli-12 september och är oförändrad på kronan vid dagens omläsning, åttonde dagen i rad.",
   "spend_label": "33 152 kr",
   "yesterday_label": "0 kr (pausat)",
@@ -180,7 +180,6 @@
  "chart_data": {
   "orders_9d": {
    "labels": [
-    "11/12",
     "12/12",
     "13/12",
     "14/12",
@@ -189,10 +188,10 @@
     "17/12",
     "18/12",
     "19/12",
-    "20/12"
+    "20/12",
+    "21/12"
    ],
    "revenue": [
-    1379,
     1395,
     1460,
     1019,
@@ -201,10 +200,10 @@
     1508,
     743,
     1417,
-    1014
+    1014,
+    768
    ],
    "orders": [
-    19,
     18,
     19,
     14,
@@ -213,12 +212,12 @@
     14,
     9,
     16,
-    13
+    13,
+    12
    ]
   },
   "organic_14d": {
    "labels": [
-    "7/12",
     "8/12",
     "9/12",
     "10/12",
@@ -231,10 +230,10 @@
     "17/12",
     "18/12",
     "19/12",
-    "20/12"
+    "20/12",
+    "21/12"
    ],
    "sessions": [
-    471,
     743,
     471,
     389,
@@ -247,10 +246,10 @@
     518,
     436,
     432,
-    599
+    599,
+    454
    ],
    "conversions": [
-    12,
     15,
     10,
     19,
@@ -263,7 +262,8 @@
     10,
     8,
     15,
-    12
+    12,
+    8
    ]
   }
  },
@@ -271,69 +271,69 @@
   {
    "name": "Betald social (Meta)",
    "dot": "#4a90e2",
-   "sessions": 4010,
-   "conversions": 118,
-   "cvr": 2.94,
+   "sessions": 3989,
+   "conversions": 116,
+   "cvr": 2.91,
    "cvr_good": false,
-   "revenue_sek": 91523,
+   "revenue_sek": 90384,
    "source": "ga4"
   },
   {
    "name": "Organisk social",
    "dot": "#14b8a6",
-   "sessions": 2879,
-   "conversions": 63,
-   "cvr": 2.19,
+   "sessions": 3067,
+   "conversions": 68,
+   "cvr": 2.22,
    "cvr_good": false,
-   "revenue_sek": 51734,
+   "revenue_sek": 56997,
    "source": "ga4"
   },
   {
    "name": "Organisk sökning",
    "dot": "#2f8f4e",
-   "sessions": 1977,
-   "conversions": 82,
-   "cvr": 4.15,
+   "sessions": 1994,
+   "conversions": 84,
+   "cvr": 4.21,
    "cvr_good": true,
-   "revenue_sek": 62577,
+   "revenue_sek": 65574,
    "source": "ga4"
   },
   {
    "name": "Direkt",
    "dot": "#8b5cf6",
-   "sessions": 1859,
-   "conversions": 32,
-   "cvr": 1.72,
+   "sessions": 1882,
+   "conversions": 31,
+   "cvr": 1.65,
    "cvr_good": false,
-   "revenue_sek": 18373,
+   "revenue_sek": 17926,
    "source": "ga4"
   },
   {
    "name": "Okänd",
    "dot": "#8a8073",
-   "sessions": 511,
-   "conversions": 61,
-   "cvr": 11.94,
+   "sessions": 500,
+   "conversions": 59,
+   "cvr": 11.8,
    "cvr_good": true,
-   "revenue_sek": 39803,
+   "revenue_sek": 36535,
    "source": "ga4"
   },
   {
    "name": "Organic Shopping",
    "dot": "#8a8073",
-   "sessions": 364,
-   "conversions": 8,
-   "cvr": 2.2,
+   "sessions": 379,
+   "conversions": 7,
+   "cvr": 1.85,
    "cvr_good": false,
-   "revenue_sek": 3467,
+   "revenue_sek": 3021,
    "source": "ga4"
   },
   {
    "name": "E-post",
    "dot": "#c96a3d",
-   "sessions": 158,
+   "sessions": 203,
    "conversions": 12,
-   "cvr": 7.59,
+   "cvr": 5.91,
    "cvr_good": true,
    "revenue_sek": 7034,
    "source": "ga4"
@@ -341,11 +341,11 @@
   {
    "name": "Övrigt",
    "dot": "#8a8073",
-   "sessions": 251,
-   "conversions": 7,
-   "cvr": 2.79,
+   "sessions": 230,
+   "conversions": 5,
+   "cvr": 2.17,
    "cvr_good": false,
-   "revenue_sek": 6157,
+   "revenue_sek": 3204,
    "source": "ga4"
   }
  ],
@@ -353,10 +353,10 @@
  "dashboard_status": [
   {
    "icon": "✅",
-   "title": "Alla siffror nyhämtade 21 december",
+   "title": "Alla siffror nyhämtade 22 december",
    "who": "Bengt",
    "status": "done",
-   "desc": "Butik, Meta och Google Ads är lästa samma morgon och täcker till och med 20 december, ordrar per land inräknade. Googles nollor är verifierade med en egen hämtning, inte antagna.",
+   "desc": "Butik, Meta och Google Ads är lästa samma morgon och täcker till och med 21 december, ordrar per land inräknade. Googles nollor är verifierade med en egen hämtning, inte antagna.",
    "role": "freshness"
   },
   {
@@ -565,68 +565,68 @@
   {
    "id": "7d",
    "label": "Last 7 days",
-   "range_start": "2026-12-14",
-   "range_end": "2026-12-20",
+   "range_start": "2026-12-15",
+   "range_end": "2026-12-21",
    "days": 7,
    "kpis": {
-    "sessions": 3578,
-    "conversion_label": "3,21%",
-    "sales_label": "€9 716",
-    "orders": 115,
-    "shopify_sales_eur": 9716.09,
-    "amazon_sales_eur": 1544.44,
-    "amazon_sales_usd": 1653.16,
-    "amazon_days_covered": 4,
-    "amazon_label": "€1 544",
-    "total_sales_eur": 11260.53,
-    "total_label": "€11 261"
+    "sessions": 3598,
+    "conversion_label": "3,14%",
+    "sales_label": "€9 465",
+    "orders": 113,
+    "shopify_sales_eur": 9464.87,
+    "amazon_sales_eur": 2468.91,
+    "amazon_sales_usd": 2643.46,
+    "amazon_days_covered": 6,
+    "amazon_label": "€2 469",
+    "total_sales_eur": 11933.78,
+    "total_label": "€11 934"
    },
    "meta": {
-    "spend_label": "28 187 kr",
-    "spend_window": "14-20 dec (Meta, hämtad 21 dec)",
-    "meta_roas": 2.69,
-    "blended_mer": 3.93,
-    "_note": "Meta 2026-12-14 till 2026-12-20, hämtat 21 december. 75 782 kr tillbaka på 28 187 kr satsat, 83 köp enligt kontot. Google hade ingen spend i fönstret. Blandad avkastning = butikens hela försäljning (110 763 kr) delad med Meta plus Google (28 187 kr). Metas egen siffra är ett anspråk; den blandade bygger på riktiga pengar och är den som ska styra beslut.",
-    "blended_mer_total": 4.55
+    "spend_label": "28 271 kr",
+    "spend_window": "15-21 dec (Meta, hämtad 22 dec)",
+    "meta_roas": 2.68,
+    "blended_mer": 3.82,
+    "_note": "Meta 2026-12-15 till 2026-12-21, hämtat 22 december. 75 690 kr tillbaka på 28 271 kr satsat, 82 köp enligt kontot. Google hade ingen spend i fönstret. Blandad avkastning = butikens hela försäljning (107 900 kr) delad med Meta plus Google (28 271 kr). Metas egen siffra är ett anspråk; den blandade bygger på riktiga pengar och är den som ska styra beslut.",
+    "blended_mer_total": 4.81
    },
    "gads": {
     "spend_label": "0 kr",
     "gads_roas": 0.0,
     "conv": 0,
     "value_label": "0 kr",
-    "_note": "Google Ads, nyhämtat 21 december, ingen spend i fönstret - verifierat med en egen hämtning, inte antaget. Senaste spend var 13 november.",
+    "_note": "Google Ads, nyhämtat 22 december, ingen spend i fönstret - verifierat med en egen hämtning, inte antaget. Senaste spend var 13 november.",
     "campaigns": []
    },
    "orders_by_country": [
     {
      "name": "USA",
      "flag": "🇺🇸",
-     "orders": 25,
-     "revenue": "€2 518"
+     "orders": 23,
+     "revenue": "€2 212"
     },
     {
      "name": "UK",
      "flag": "🇬🇧",
-     "orders": 24,
-     "revenue": "€1 860"
+     "orders": 25,
+     "revenue": "€2 050"
     },
     {
      "name": "Italy",
      "flag": "🇮🇹",
-     "orders": 26,
-     "revenue": "€1 781"
+     "orders": 25,
+     "revenue": "€1 621"
     },
     {
      "name": "Australia",
      "flag": "🇦🇺",
-     "orders": 16,
-     "revenue": "€1 438"
+     "orders": 17,
+     "revenue": "€1 521"
     },
     {
      "name": "Sweden",
      "flag": "🇸🇪",
      "orders": 4,
-     "revenue": "€592"
+     "revenue": "€594"
     },
     {
      "name": "Belgium",
@@ -638,7 +638,7 @@
      "name": "Netherlands",
      "flag": "🇳🇱",
      "orders": 7,
-     "revenue": "€479"
+     "revenue": "€463"
     },
     {
      "name": "Denmark",
@@ -657,62 +657,57 @@
      "flag": "🇸🇮",
      "orders": 1,
      "revenue": "€53"
-    },
-    {
-     "name": "Ireland",
-     "flag": "🇮🇪",
-     "orders": 1,
-     "revenue": "€44"
     }
    ],
    "landing_pages": [
     {
      "name": "/pages/lying-pirates-lp",
      "path": "/pages/lying-pirates-lp",
-     "sessions": 1226,
-     "conv_pct": 2.04
+     "sessions": 1447,
+     "conv_pct": 2.14
     },
     {
      "name": "Homepage",
      "path": "/",
-     "sessions": 588,
-     "conv_pct": 3.06
-    },
-    {
-     "name": "/pages/lying-pirates-sale",
-     "path": "/pages/lying-pirates-sale",
-     "sessions": 365,
-     "conv_pct": 3.56
+     "sessions": 620,
+     "conv_pct": 2.58
     },
     {
      "name": "/it/products/lying-pirates-base-game",
      "path": "/it/products/lying-pirates-base-game",
-     "sessions": 297,
-     "conv_pct": 1.01
+     "sessions": 305,
+     "conv_pct": 0.98,
+     "alert": true
     },
     {
-     "name": "/pages/lying-pirates-sale-au",
-     "path": "/pages/lying-pirates-sale-au",
-     "sessions": 148,
-     "conv_pct": 2.03
+     "name": "/pages/lying-pirates-sale",
+     "path": "/pages/lying-pirates-sale",
+     "sessions": 211,
+     "conv_pct": 3.32
     },
     {
      "name": "Base Game (product)",
      "path": "/products/lying-pirates-base-game",
-     "sessions": 85,
-     "conv_pct": 7.06
+     "sessions": 79,
+     "conv_pct": 8.86
+    },
+    {
+     "name": "/pages/lying-pirates-sale-au",
+     "path": "/pages/lying-pirates-sale-au",
+     "sessions": 77,
+     "conv_pct": 3.9
     },
     {
      "name": "Big Box (product)",
      "path": "/products/lying-pirates-big-box",
-     "sessions": 78,
-     "conv_pct": 5.13
+     "sessions": 70,
+     "conv_pct": 5.71
     },
     {
      "name": "/de/pages/lying-pirates-lp",
      "path": "/de/pages/lying-pirates-lp",
-     "sessions": 66,
-     "conv_pct": 1.52
+     "sessions": 64,
+     "conv_pct": 1.56
     }
    ],
    "flags": [
@@ -736,90 +731,90 @@
     }
    ],
    "conversion": {
-    "orders": 115,
-    "sessions_ga4": 3578,
-    "sessions_shopify": 3478,
-    "sessions_landing_pages": 115,
-    "sessions_store": 3463,
+    "orders": 113,
+    "sessions_ga4": 3598,
+    "sessions_shopify": 3415,
+    "sessions_landing_pages": 110,
+    "sessions_store": 3488,
     "shopify_pct": 3.31,
-    "blended_pct": 3.21,
+    "blended_pct": 3.14,
     "landing_pages_pct": 0.0,
-    "store_pct": 3.32,
-    "ga4_purchases_seen": 91,
+    "store_pct": 3.24,
+    "ga4_purchases_seen": 88,
     "split_is_estimated": true
    }
   },
   {
    "id": "30d",
    "label": "Last 30 days",
-   "range_start": "2026-11-21",
-   "range_end": "2026-12-20",
+   "range_start": "2026-11-22",
+   "range_end": "2026-12-21",
    "days": 30,
    "kpis": {
-    "sessions": 11668,
-    "conversion_label": "3,81%",
-    "sales_label": "€34 449",
-    "orders": 445,
-    "shopify_sales_eur": 34449.25,
-    "amazon_sales_eur": 4735.21,
-    "amazon_sales_usd": 5068.56,
-    "amazon_days_covered": 27,
-    "amazon_label": "€4 735",
-    "total_sales_eur": 39184.46,
-    "total_label": "€39 184"
+    "sessions": 11931,
+    "conversion_label": "3,71%",
+    "sales_label": "€34 113",
+    "orders": 443,
+    "shopify_sales_eur": 34113.2,
+    "amazon_sales_eur": 5541.38,
+    "amazon_sales_usd": 5933.15,
+    "amazon_days_covered": 29,
+    "amazon_label": "€5 541",
+    "total_sales_eur": 39654.58,
+    "total_label": "€39 655"
    },
    "meta": {
-    "spend_label": "106 767 kr",
-    "spend_window": "21 nov-20 dec (Meta, hämtad 21 dec)",
-    "meta_roas": 2.31,
-    "blended_mer": 3.68,
-    "_note": "Meta 2026-11-21 till 2026-12-20, hämtat 21 december. 246 818 kr tillbaka på 106 767 kr satsat, 271 köp enligt kontot. Google hade ingen spend i fönstret. Blandad avkastning = butikens hela försäljning (392 721 kr) delad med Meta plus Google (106 767 kr). Metas egen siffra är ett anspråk; den blandade bygger på riktiga pengar och är den som ska styra beslut.",
-    "blended_mer_total": 4.18
+    "spend_label": "106 863 kr",
+    "spend_window": "22 nov-21 dec (Meta, hämtad 22 dec)",
+    "meta_roas": 2.32,
+    "blended_mer": 3.64,
+    "_note": "Meta 2026-11-22 till 2026-12-21, hämtat 22 december. 247 740 kr tillbaka på 106 863 kr satsat, 271 köp enligt kontot. Google hade ingen spend i fönstret. Blandad avkastning = butikens hela försäljning (388 890 kr) delad med Meta plus Google (106 863 kr). Metas egen siffra är ett anspråk; den blandade bygger på riktiga pengar och är den som ska styra beslut.",
+    "blended_mer_total": 4.23
    },
    "gads": {
     "spend_label": "0 kr",
     "gads_roas": 0.0,
     "conv": 0,
     "value_label": "0 kr",
-    "_note": "Google Ads, nyhämtat 21 december, ingen spend i fönstret - verifierat med en egen hämtning, inte antaget. Senaste spend var 13 november.",
+    "_note": "Google Ads, nyhämtat 22 december, ingen spend i fönstret - verifierat med en egen hämtning, inte antaget. Senaste spend var 13 november.",
     "campaigns": []
    },
    "orders_by_country": [
     {
-     "name": "Italy",
-     "flag": "🇮🇹",
-     "orders": 95,
-     "revenue": "€7 217"
-    },
-    {
      "name": "USA",
      "flag": "🇺🇸",
      "orders": 91,
-     "revenue": "€7 000"
+     "revenue": "€7 009"
     },
     {
      "name": "UK",
      "flag": "🇬🇧",
-     "orders": 88,
-     "revenue": "€6 731"
+     "orders": 89,
+     "revenue": "€6 922"
+    },
+    {
+     "name": "Italy",
+     "flag": "🇮🇹",
+     "orders": 92,
+     "revenue": "€6 837"
     },
     {
      "name": "Australia",
      "flag": "🇦🇺",
-     "orders": 47,
-     "revenue": "€3 889"
+     "orders": 49,
+     "revenue": "€4 071"
     },
     {
      "name": "Germany",
      "flag": "🇩🇪",
-     "orders": 33,
-     "revenue": "€2 658"
+     "orders": 31,
+     "revenue": "€2 558"
     },
     {
      "name": "Sweden",
      "flag": "🇸🇪",
-     "orders": 13,
-     "revenue": "€1 678"
+     "orders": 14,
+     "revenue": "€1 692"
     },
     {
      "name": "Belgium",
@@ -830,26 +825,26 @@
     {
      "name": "Netherlands",
      "flag": "🇳🇱",
-     "orders": 15,
-     "revenue": "€1 020"
-    },
-    {
-     "name": "France",
-     "flag": "🇫🇷",
-     "orders": 10,
-     "revenue": "€716"
-    },
-    {
-     "name": "Spain",
-     "flag": "🇪🇸",
-     "orders": 11,
-     "revenue": "€541"
+     "orders": 17,
+     "revenue": "€1 120"
     },
     {
      "name": "New Zealand",
      "flag": "🇳🇿",
      "orders": 6,
      "revenue": "€495"
+    },
+    {
+     "name": "Spain",
+     "flag": "🇪🇸",
+     "orders": 10,
+     "revenue": "€465"
+    },
+    {
+     "name": "France",
+     "flag": "🇫🇷",
+     "orders": 8,
+     "revenue": "€440"
     },
     {
      "name": "Denmark",
@@ -910,14 +905,14 @@
     {
      "name": "Homepage",
      "path": "/",
-     "sessions": 1916,
-     "conv_pct": 3.86
+     "sessions": 1991,
+     "conv_pct": 3.72
     },
     {
      "name": "/pages/lying-pirates-lp",
      "path": "/pages/lying-pirates-lp",
-     "sessions": 1507,
-     "conv_pct": 1.66
+     "sessions": 1732,
+     "conv_pct": 1.79
     },
     {
      "name": "/pages/lying-pirates-sale-au",
@@ -926,22 +921,22 @@
      "conv_pct": 3.18
     },
     {
-     "name": "Base Game (product)",
-     "path": "/products/lying-pirates-base-game",
-     "sessions": 331,
-     "conv_pct": 5.74
-    },
-    {
      "name": "Big Box (product)",
      "path": "/products/lying-pirates-big-box",
-     "sessions": 327,
-     "conv_pct": 3.06
+     "sessions": 330,
+     "conv_pct": 3.03
+    },
+    {
+     "name": "Base Game (product)",
+     "path": "/products/lying-pirates-base-game",
+     "sessions": 329,
+     "conv_pct": 5.78
     },
     {
      "name": "/it/products/lying-pirates-base-game",
      "path": "/it/products/lying-pirates-base-game",
-     "sessions": 312,
-     "conv_pct": 0.96,
+     "sessions": 324,
+     "conv_pct": 0.93,
      "alert": true
     },
     {
@@ -972,15 +967,15 @@
     }
    ],
    "conversion": {
-    "orders": 445,
-    "sessions_ga4": 11668,
-    "sessions_shopify": 11289,
-    "sessions_landing_pages": 867,
-    "sessions_store": 10801,
-    "shopify_pct": 3.94,
-    "blended_pct": 3.81,
-    "landing_pages_pct": 2.47,
-    "store_pct": 3.92,
+    "orders": 443,
+    "sessions_ga4": 11931,
+    "sessions_shopify": 11567,
+    "sessions_landing_pages": 831,
+    "sessions_store": 11100,
+    "shopify_pct": 3.83,
+    "blended_pct": 3.71,
+    "landing_pages_pct": 2.41,
+    "store_pct": 3.81,
     "ga4_purchases_seen": 332,
     "split_is_estimated": true
    }
@@ -989,35 +984,35 @@
    "id": "thismonth",
    "label": "December (month to date)",
    "range_start": "2026-12-01",
-   "range_end": "2026-12-20",
-   "days": 20,
+   "range_end": "2026-12-21",
+   "days": 21,
    "kpis": {
-    "sessions": 9243,
-    "conversion_label": "3,45%",
-    "sales_label": "€25 288",
-    "orders": 319,
-    "shopify_sales_eur": 25287.67,
-    "amazon_sales_eur": 2188.03,
-    "amazon_sales_usd": 2342.06,
-    "amazon_days_covered": 17,
-    "amazon_label": "€2 188",
-    "total_sales_eur": 27475.7,
-    "total_label": "€27 476"
+    "sessions": 9687,
+    "conversion_label": "3,41%",
+    "sales_label": "€26 012",
+    "orders": 330,
+    "shopify_sales_eur": 26011.73,
+    "amazon_sales_eur": 3406.2,
+    "amazon_sales_usd": 3647.01,
+    "amazon_days_covered": 20,
+    "amazon_label": "€3 406",
+    "total_sales_eur": 29417.93,
+    "total_label": "€29 418"
    },
    "meta": {
-    "spend_label": "73 277 kr",
-    "spend_window": "1-20 dec (Meta, hämtad 21 dec)",
-    "meta_roas": 2.72,
-    "blended_mer": 3.93,
-    "_note": "Meta 2026-12-01 till 2026-12-20, hämtat 21 december. 199 171 kr tillbaka på 73 277 kr satsat, 216 köp enligt kontot. Google hade ingen spend i fönstret. Blandad avkastning = butikens hela försäljning (288 279 kr) delad med Meta plus Google (73 277 kr). Metas egen siffra är ett anspråk; den blandade bygger på riktiga pengar och är den som ska styra beslut.",
-    "blended_mer_total": 4.27
+    "spend_label": "76 632 kr",
+    "spend_window": "1-21 dec (Meta, hämtad 22 dec)",
+    "meta_roas": 2.69,
+    "blended_mer": 3.87,
+    "_note": "Meta 2026-12-01 till 2026-12-21, hämtat 22 december. 206 292 kr tillbaka på 76 632 kr satsat, 223 köp enligt kontot. Google hade ingen spend i fönstret. Blandad avkastning = butikens hela försäljning (296 534 kr) delad med Meta plus Google (76 632 kr). Metas egen siffra är ett anspråk; den blandade bygger på riktiga pengar och är den som ska styra beslut.",
+    "blended_mer_total": 4.38
    },
    "gads": {
     "spend_label": "0 kr",
     "gads_roas": 0.0,
     "conv": 0,
     "value_label": "0 kr",
-    "_note": "Google Ads, nyhämtat 21 december, ingen spend i fönstret - verifierat med en egen hämtning, inte antaget. Senaste spend var 13 november.",
+    "_note": "Google Ads, nyhämtat 22 december, ingen spend i fönstret - verifierat med en egen hämtning, inte antaget. Senaste spend var 13 november.",
     "campaigns": []
    },
    "orders_by_country": [
@@ -1025,31 +1020,31 @@
      "name": "USA",
      "flag": "🇺🇸",
      "orders": 73,
-     "revenue": "€5 333"
+     "revenue": "€5 342"
     },
     {
      "name": "Italy",
      "flag": "🇮🇹",
-     "orders": 64,
-     "revenue": "€5 150"
+     "orders": 66,
+     "revenue": "€5 202"
     },
     {
      "name": "UK",
      "flag": "🇬🇧",
-     "orders": 59,
-     "revenue": "€4 772"
+     "orders": 63,
+     "revenue": "€5 140"
     },
     {
      "name": "Australia",
      "flag": "🇦🇺",
-     "orders": 45,
-     "revenue": "€3 822"
+     "orders": 47,
+     "revenue": "€4 004"
     },
     {
      "name": "Sweden",
      "flag": "🇸🇪",
-     "orders": 10,
-     "revenue": "€1 379"
+     "orders": 11,
+     "revenue": "€1 393"
     },
     {
      "name": "Germany",
@@ -1066,8 +1061,8 @@
     {
      "name": "Netherlands",
      "flag": "🇳🇱",
-     "orders": 12,
-     "revenue": "€871"
+     "orders": 14,
+     "revenue": "€970"
     },
     {
      "name": "New Zealand",
@@ -1134,14 +1129,14 @@
     {
      "name": "/pages/lying-pirates-lp",
      "path": "/pages/lying-pirates-lp",
-     "sessions": 1491,
-     "conv_pct": 1.68
+     "sessions": 1717,
+     "conv_pct": 1.81
     },
     {
      "name": "Homepage",
      "path": "/",
-     "sessions": 1379,
-     "conv_pct": 3.63
+     "sessions": 1486,
+     "conv_pct": 3.36
     },
     {
      "name": "/pages/lying-pirates-sale-au",
@@ -1152,26 +1147,26 @@
     {
      "name": "/it/products/lying-pirates-base-game",
      "path": "/it/products/lying-pirates-base-game",
-     "sessions": 311,
-     "conv_pct": 0.96,
+     "sessions": 323,
+     "conv_pct": 0.93,
      "alert": true
     },
     {
      "name": "Big Box (product)",
      "path": "/products/lying-pirates-big-box",
-     "sessions": 245,
-     "conv_pct": 4.08
+     "sessions": 256,
+     "conv_pct": 3.91
     },
     {
      "name": "Base Game (product)",
      "path": "/products/lying-pirates-base-game",
-     "sessions": 237,
-     "conv_pct": 5.49
+     "sessions": 245,
+     "conv_pct": 5.71
     },
     {
      "name": "/blog/it/12-best-board-games-for-6-plus-players",
      "path": "/blog/it/12-best-board-games-for-6-plus-players",
-     "sessions": 124,
+     "sessions": 131,
      "conv_pct": 0.0
     }
    ],
@@ -1190,52 +1185,52 @@
     }
    ],
    "conversion": {
-    "orders": 319,
-    "sessions_ga4": 9243,
-    "sessions_shopify": 8786,
-    "sessions_landing_pages": 189,
-    "sessions_store": 9054,
-    "shopify_pct": 3.63,
-    "blended_pct": 3.45,
-    "landing_pages_pct": 1.38,
-    "store_pct": 3.49,
-    "ga4_purchases_seen": 245,
+    "orders": 330,
+    "sessions_ga4": 9687,
+    "sessions_shopify": 9188,
+    "sessions_landing_pages": 198,
+    "sessions_store": 9489,
+    "shopify_pct": 3.59,
+    "blended_pct": 3.41,
+    "landing_pages_pct": 1.31,
+    "store_pct": 3.45,
+    "ga4_purchases_seen": 252,
     "split_is_estimated": true
    }
   },
   {
    "id": "90d",
    "label": "Last 90 days",
-   "range_start": "2026-09-22",
-   "range_end": "2026-12-20",
+   "range_start": "2026-09-23",
+   "range_end": "2026-12-21",
    "days": 90,
    "kpis": {
-    "sessions": 35600,
+    "sessions": 35836,
     "conversion_label": "3,20%",
-    "sales_label": "€90 915",
-    "orders": 1138,
-    "shopify_sales_eur": 90914.66,
-    "amazon_sales_eur": 19744.75,
-    "amazon_sales_usd": 21134.81,
-    "amazon_days_covered": 84,
-    "amazon_label": "€19 745",
-    "total_sales_eur": 110659.41,
-    "total_label": "€110 659"
+    "sales_label": "€91 389",
+    "orders": 1145,
+    "shopify_sales_eur": 91389.03,
+    "amazon_sales_eur": 20958.02,
+    "amazon_sales_usd": 22439.76,
+    "amazon_days_covered": 87,
+    "amazon_label": "€20 958",
+    "total_sales_eur": 112347.05,
+    "total_label": "€112 347"
    },
    "meta": {
-    "spend_label": "486 253 kr",
-    "spend_window": "22 sep-20 dec (Meta, hämtad 21 dec)",
-    "meta_roas": 1.21,
+    "spend_label": "488 120 kr",
+    "spend_window": "23 sep-21 dec (Meta, hämtad 22 dec)",
+    "meta_roas": 1.22,
     "blended_mer": 2.11,
-    "_note": "Meta 2026-09-22 till 2026-12-20, hämtat 21 december. 589 542 kr tillbaka på 486 253 kr satsat, 648 köp enligt kontot. Google drog 4 660 kr i fönstret. Blandad avkastning = butikens hela försäljning (1 036 427 kr) delad med Meta plus Google (490 913 kr). Metas egen siffra är ett anspråk; den blandade bygger på riktiga pengar och är den som ska styra beslut.",
-    "blended_mer_total": 2.57
+    "_note": "Meta 2026-09-23 till 2026-12-21, hämtat 22 december. 595 974 kr tillbaka på 488 120 kr satsat, 653 köp enligt kontot. Google drog 4 660 kr i fönstret. Blandad avkastning = butikens hela försäljning (1 041 835 kr) delad med Meta plus Google (492 780 kr). Metas egen siffra är ett anspråk; den blandade bygger på riktiga pengar och är den som ska styra beslut.",
+    "blended_mer_total": 2.6
    },
    "gads": {
     "spend_label": "4 660 kr",
     "gads_roas": 8.58,
     "conv": 46,
     "value_label": "39 988 kr",
-    "_note": "Google Ads, nyhämtat 21 december, siffran gäller de dagar i fönstret som hade spend. Senaste spend var 13 november.",
+    "_note": "Google Ads, nyhämtat 22 december, siffran gäller de dagar i fönstret som hade spend. Senaste spend var 13 november.",
     "campaigns": [
      {
       "name": "Brand Search - All Markets",
@@ -1270,14 +1265,14 @@
     {
      "name": "USA",
      "flag": "🇺🇸",
-     "orders": 253,
-     "revenue": "€22 631"
+     "orders": 251,
+     "revenue": "€22 580"
     },
     {
      "name": "UK",
      "flag": "🇬🇧",
-     "orders": 217,
-     "revenue": "€18 470"
+     "orders": 220,
+     "revenue": "€18 785"
     },
     {
      "name": "Unknown",
@@ -1288,14 +1283,14 @@
     {
      "name": "Italy",
      "flag": "🇮🇹",
-     "orders": 154,
-     "revenue": "€10 981"
+     "orders": 156,
+     "revenue": "€11 032"
     },
     {
      "name": "Australia",
      "flag": "🇦🇺",
-     "orders": 74,
-     "revenue": "€5 566"
+     "orders": 76,
+     "revenue": "€5 748"
     },
     {
      "name": "Belgium",
@@ -1318,8 +1313,8 @@
     {
      "name": "Sweden",
      "flag": "🇸🇪",
-     "orders": 25,
-     "revenue": "€2 702"
+     "orders": 26,
+     "revenue": "€2 716"
     },
     {
      "name": "Denmark",
@@ -1330,8 +1325,8 @@
     {
      "name": "Netherlands",
      "flag": "🇳🇱",
-     "orders": 20,
-     "revenue": "€1 249"
+     "orders": 22,
+     "revenue": "€1 349"
     },
     {
      "name": "France",
@@ -1352,12 +1347,6 @@
      "revenue": "€340"
     },
     {
-     "name": "Poland",
-     "flag": "🇵🇱",
-     "orders": 4,
-     "revenue": "€224"
-    },
-    {
      "name": "Portugal",
      "flag": "🇵🇹",
      "orders": 3,
@@ -1374,6 +1363,12 @@
      "flag": "🇫🇮",
      "orders": 3,
      "revenue": "€167"
+    },
+    {
+     "name": "Poland",
+     "flag": "🇵🇱",
+     "orders": 3,
+     "revenue": "€88"
     },
     {
      "name": "Romania",
@@ -1422,21 +1417,21 @@
     {
      "name": "Homepage",
      "path": "/",
-     "sessions": 5146,
-     "conv_pct": 2.74
+     "sessions": 5214,
+     "conv_pct": 2.7
     },
     {
      "name": "CoG Big Box LP (B)",
      "path": "/lp/lying-pirates-cities-of-greed-big-box-b",
-     "sessions": 3715,
-     "conv_pct": 0.89,
+     "sessions": 3672,
+     "conv_pct": 0.87,
      "alert": true
     },
     {
      "name": "CoG Big Box LP (A)",
      "path": "/lp/lying-pirates-cities-of-greed-big-box",
-     "sessions": 3698,
-     "conv_pct": 0.62,
+     "sessions": 3643,
+     "conv_pct": 0.63,
      "alert": true
     },
     {
@@ -1446,22 +1441,22 @@
      "conv_pct": 2.49
     },
     {
-     "name": "/lp/blackbeard-us",
-     "path": "/lp/blackbeard-us",
-     "sessions": 1580,
-     "conv_pct": 1.01
-    },
-    {
      "name": "/pages/lying-pirates-lp",
      "path": "/pages/lying-pirates-lp",
-     "sessions": 1507,
-     "conv_pct": 1.66
+     "sessions": 1732,
+     "conv_pct": 1.79
+    },
+    {
+     "name": "/lp/blackbeard-us",
+     "path": "/lp/blackbeard-us",
+     "sessions": 1582,
+     "conv_pct": 1.01
     },
     {
      "name": "Big Box (product)",
      "path": "/products/lying-pirates-big-box",
-     "sessions": 1378,
-     "conv_pct": 2.32
+     "sessions": 1375,
+     "conv_pct": 2.25
     },
     {
      "name": "Light checkout",
@@ -1534,31 +1529,31 @@
     }
    ],
    "conversion": {
-    "orders": 1138,
-    "sessions_ga4": 35600,
-    "sessions_shopify": 21560,
-    "sessions_landing_pages": 16187,
-    "sessions_store": 19413,
-    "shopify_pct": 5.28,
+    "orders": 1145,
+    "sessions_ga4": 35836,
+    "sessions_shopify": 21849,
+    "sessions_landing_pages": 16098,
+    "sessions_store": 19738,
+    "shopify_pct": 5.24,
     "blended_pct": 3.2,
-    "landing_pages_pct": 1.56,
-    "store_pct": 4.56,
-    "ga4_purchases_seen": 696,
+    "landing_pages_pct": 1.55,
+    "store_pct": 4.53,
+    "ga4_purchases_seen": 701,
     "split_is_estimated": true
    }
   },
   {
    "id": "yesterday",
-   "label": "Yesterday (Dec 20)",
-   "range_start": "2026-12-20",
-   "range_end": "2026-12-20",
+   "label": "Yesterday (Dec 21)",
+   "range_start": "2026-12-21",
+   "range_end": "2026-12-21",
    "days": 1,
    "kpis": {
-    "sessions": 588,
-    "conversion_label": "2,21%",
-    "sales_label": "€1 014",
-    "orders": 13,
-    "shopify_sales_eur": 1013.86,
+    "sessions": 442,
+    "conversion_label": "2,71%",
+    "sales_label": "€768",
+    "orders": 12,
+    "shopify_sales_eur": 768.16,
     "amazon_sales_eur": null,
     "amazon_sales_usd": null,
     "amazon_days_covered": 0,
@@ -1567,12 +1562,12 @@
     "total_label": null
    },
    "meta": {
-    "spend_label": "4 304 kr",
-    "meta_roas": 1.91,
-    "blended_mer": 2.69,
+    "spend_label": "3 332 kr",
+    "meta_roas": 2.14,
+    "blended_mer": 2.63,
     "blended_mer_total": null,
-    "_note": "Allt hämtat 21 december, läst 6 timmar efter dygnets slut. 20 december: Meta drog 4 304 kr och bokför 11 köp värda 8 236 kr, alltså 1,91 tillbaka enligt kontot. Butiken tog in 1 013,86 EUR på 13 ordrar, cirka 11 558 kr från ALLA kanaler. Metas anspråk är därmed 71 procent av hela kassan. Mätt mot riktiga pengar: 2,69 tillbaka per annonskrona.",
-    "spend_window": "20 dec (Meta, hämtad 21 dec)"
+    "_note": "Allt hämtat 22 december, läst 6 timmar efter dygnets slut. 21 december: Meta drog 3 332 kr och bokför 7 köp värda 7 121 kr, alltså 2,14 tillbaka enligt kontot. Butiken tog in 768,16 EUR på 12 ordrar, cirka 8 757 kr från ALLA kanaler. Metas anspråk är därmed 81 procent av hela kassan. Mätt mot riktiga pengar: 2,63 tillbaka per annonskrona.",
+    "spend_window": "21 dec (Meta, hämtad 22 dec)"
    },
    "gads": {
     "spend_label": "0 kr",
@@ -1580,20 +1575,14 @@
     "gads_roas": 0.0,
     "conv": 0,
     "campaigns": [],
-    "_note": "Google Ads, nyhämtat 21 december, ingen spend i fönstret - verifierat med en egen hämtning, inte antaget. Senaste spend var 13 november."
+    "_note": "Google Ads, nyhämtat 22 december, ingen spend i fönstret - verifierat med en egen hämtning, inte antaget. Senaste spend var 13 november."
    },
    "orders_by_country": [
     {
      "name": "UK",
      "flag": "🇬🇧",
-     "orders": 5,
-     "revenue": "€448"
-    },
-    {
-     "name": "USA",
-     "flag": "🇺🇸",
-     "orders": 3,
-     "revenue": "€228"
+     "orders": 4,
+     "revenue": "€368"
     },
     {
      "name": "Australia",
@@ -1602,80 +1591,98 @@
      "revenue": "€182"
     },
     {
+     "name": "Netherlands",
+     "flag": "🇳🇱",
+     "orders": 2,
+     "revenue": "€100"
+    },
+    {
+     "name": "USA",
+     "flag": "🇺🇸",
+     "orders": 1,
+     "revenue": "€53"
+    },
+    {
      "name": "Italy",
      "flag": "🇮🇹",
-     "orders": 3,
-     "revenue": "€156"
+     "orders": 2,
+     "revenue": "€52"
+    },
+    {
+     "name": "Sweden",
+     "flag": "🇸🇪",
+     "orders": 1,
+     "revenue": "€14"
     }
    ],
    "landing_pages": [
     {
      "name": "/pages/lying-pirates-lp",
      "path": "/pages/lying-pirates-lp",
-     "sessions": 312,
-     "conv_pct": 1.28
+     "sessions": 224,
+     "conv_pct": 2.23
     },
     {
      "name": "Homepage",
      "path": "/",
-     "sessions": 80,
-     "conv_pct": 2.5
+     "sessions": 106,
+     "conv_pct": 0.0
     },
     {
      "name": "/it/products/lying-pirates-base-game",
      "path": "/it/products/lying-pirates-base-game",
-     "sessions": 46,
+     "sessions": 11,
+     "conv_pct": 0.0
+    },
+    {
+     "name": "Big Box (product)",
+     "path": "/products/lying-pirates-big-box",
+     "sessions": 11,
      "conv_pct": 0.0
     },
     {
      "name": "Base Game (product)",
      "path": "/products/lying-pirates-base-game",
-     "sessions": 16,
-     "conv_pct": 6.25
-    },
-    {
-     "name": "/de/pages/lying-pirates-lp",
-     "path": "/de/pages/lying-pirates-lp",
-     "sessions": 13,
-     "conv_pct": 0.0
+     "sessions": 8,
+     "conv_pct": 12.5
     },
     {
      "name": "/blog/it/12-best-board-games-for-6-plus-players",
      "path": "/blog/it/12-best-board-games-for-6-plus-players",
-     "sessions": 11,
+     "sessions": 7,
      "conv_pct": 0.0
     },
     {
-     "name": "Dark cart",
-     "path": "/lp/v3",
-     "sessions": 9,
+     "name": "/collections/games",
+     "path": "/collections/games",
+     "sessions": 7,
      "conv_pct": 0.0
     },
     {
-     "name": "/blog/de/12-best-board-games-for-6-plus-players",
-     "path": "/blog/de/12-best-board-games-for-6-plus-players",
-     "sessions": 8,
+     "name": "/products/lying-pirates-big-box-pre-order",
+     "path": "/products/lying-pirates-big-box-pre-order",
+     "sessions": 7,
      "conv_pct": 0.0
     }
    ],
    "flags": [],
    "conversion": {
-    "orders": 13,
-    "sessions_ga4": 588,
-    "sessions_shopify": 556,
-    "sessions_landing_pages": 24,
-    "sessions_store": 564,
-    "shopify_pct": 2.34,
-    "blended_pct": 2.21,
+    "orders": 12,
+    "sessions_ga4": 442,
+    "sessions_shopify": 402,
+    "sessions_landing_pages": 9,
+    "sessions_store": 433,
+    "shopify_pct": 2.99,
+    "blended_pct": 2.71,
     "landing_pages_pct": 0.0,
-    "store_pct": 2.3,
-    "ga4_purchases_seen": 10,
+    "store_pct": 2.77,
+    "ga4_purchases_seen": 7,
     "split_is_estimated": true
    }
   }
  ],
  "inventory_data": {
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "velocity_window_days": 30,
   "filter_note": "Add-On Box + Upgrade Box exkluderade per Lucas 2026-07-24 (irrelevanta produkter)",
   "warehouses": [
@@ -1710,16 +1717,16 @@
     "title": "BIG BOX",
     "variant": "English",
     "sku": "NPGLPGFBB01EN",
-    "velocity": 2.67,
+    "velocity": 2.77,
     "stock": {
      "bridge": 0,
-     "armarlo": 45,
+     "armarlo": 44,
      "meeples": 0,
      "pts": 0,
-     "zatu": 46,
-     "total": 91
+     "zatu": 44,
+     "total": 88
     },
-    "days": 34,
+    "days": 32,
     "status": "watch",
     "warehouse_scope": [
      "bridge",
@@ -1733,7 +1740,7 @@
     "title": "BIG BOX",
     "variant": "Italian",
     "sku": "NPGLPGFBB02IT",
-    "velocity": 0.77,
+    "velocity": 0.7,
     "stock": {
      "bridge": 0,
      "armarlo": 0,
@@ -1773,7 +1780,7 @@
     "title": "BIG BOX",
     "variant": "French",
     "sku": "NPGLPGFBB01FR",
-    "velocity": 0.23,
+    "velocity": 0.17,
     "stock": {
      "bridge": 0,
      "armarlo": 0,
@@ -1782,7 +1789,7 @@
      "zatu": 0,
      "total": 71
     },
-    "days": 309,
+    "days": 418,
     "status": "ok",
     "warehouse_scope": [
      "meeples",
@@ -1793,7 +1800,7 @@
     "title": "BIG BOX",
     "variant": "Spanish",
     "sku": "NPGLPGFBB01ES",
-    "velocity": 0.07,
+    "velocity": 0.03,
     "stock": {
      "bridge": 0,
      "armarlo": 0,
@@ -1802,8 +1809,8 @@
      "zatu": 0,
      "total": 1
     },
-    "days": 14,
-    "status": "low",
+    "days": 33,
+    "status": "watch",
     "warehouse_scope": [
      "meeples",
      "pts"
@@ -1813,16 +1820,16 @@
     "title": "Base Game",
     "variant": "English",
     "sku": "NPGLPGFRT02EN",
-    "velocity": 5.47,
+    "velocity": 5.53,
     "stock": {
-     "bridge": 606,
-     "armarlo": 140,
+     "bridge": 605,
+     "armarlo": 139,
      "meeples": 0,
-     "pts": 690,
-     "zatu": 24,
-     "total": 1460
+     "pts": 688,
+     "zatu": 23,
+     "total": 1455
     },
-    "days": 267,
+    "days": 263,
     "status": "ok",
     "warehouse_scope": [
      "bridge",
@@ -1841,11 +1848,11 @@
      "bridge": 0,
      "armarlo": 0,
      "meeples": 0,
-     "pts": 887,
+     "pts": 884,
      "zatu": 0,
-     "total": 887
+     "total": 884
     },
-    "days": 467,
+    "days": 465,
     "status": "ok",
     "warehouse_scope": [
      "meeples",
@@ -1856,7 +1863,7 @@
     "title": "Base Game",
     "variant": "German",
     "sku": "NPGLPGFRT02DE",
-    "velocity": 0.5,
+    "velocity": 0.43,
     "stock": {
      "bridge": 0,
      "armarlo": 0,
@@ -1865,7 +1872,7 @@
      "zatu": 0,
      "total": 746
     },
-    "days": 1492,
+    "days": 1735,
     "status": "ok",
     "warehouse_scope": [
      "meeples",
@@ -1916,14 +1923,14 @@
     "title": "Kraken Mini-Expansion",
     "variant": "Default",
     "sku": "NPGKMP01",
-    "velocity": 2.2,
+    "velocity": 2.13,
     "stock": {
      "bridge": -1,
      "armarlo": 26,
      "meeples": 4,
      "pts": -3,
-     "zatu": 10,
-     "total": 36
+     "zatu": 8,
+     "total": 34
     },
     "days": 16,
     "status": "low",
@@ -1939,7 +1946,7 @@
     "title": "Cities of Greed",
     "variant": "Default",
     "sku": "NPGLPGFCOG01",
-    "velocity": 1.23,
+    "velocity": 1.13,
     "stock": {
      "bridge": 6,
      "armarlo": 144,
@@ -1948,7 +1955,7 @@
      "zatu": 0,
      "total": 150
     },
-    "days": 122,
+    "days": 133,
     "status": "ok",
     "warehouse_scope": [
      "bridge",
@@ -1962,16 +1969,16 @@
     "title": "Custom Insert",
     "variant": "Default",
     "sku": "NPGCI",
-    "velocity": 0.97,
+    "velocity": 0.87,
     "stock": {
-     "bridge": 28,
+     "bridge": 29,
      "armarlo": 0,
      "meeples": 7,
      "pts": -4,
      "zatu": 87,
-     "total": 118
+     "total": 119
     },
-    "days": 122,
+    "days": 137,
     "status": "ok",
     "warehouse_scope": [
      "bridge",
@@ -1985,16 +1992,16 @@
     "title": "8-Player Components",
     "variant": "Default",
     "sku": "NPG8PCP01",
-    "velocity": 2.67,
+    "velocity": 2.63,
     "stock": {
      "bridge": 104,
      "armarlo": 40,
      "meeples": 11,
-     "pts": 7,
-     "zatu": 92,
-     "total": 254
+     "pts": 6,
+     "zatu": 91,
+     "total": 252
     },
-    "days": 95,
+    "days": 96,
     "status": "ok",
     "warehouse_scope": [
      "bridge",
@@ -2008,8 +2015,8 @@
  },
  "gads_periods": {
   "since": "2026-07-08",
-  "until": "2026-12-20",
-  "days": 166,
+  "until": "2026-12-21",
+  "days": 167,
   "total_spend_sek": 33152,
   "total_conv": 109,
   "total_conv_value_sek": 107634,
@@ -2068,9 +2075,9 @@
  },
  "_n": 5,
  "fx": {
-  "usd_per_eur": 1.0704,
-  "sek_per_eur": 11.283,
-  "date": "2026-12-18",
+  "usd_per_eur": 1.0707,
+  "sek_per_eur": 11.2465,
+  "date": "2026-12-21",
   "source": "ECB eurofxref-daily"
  },
  "amazon": {
@@ -2081,98 +2088,98 @@
     "orders": 4,
     "sales_usd": 144.8,
     "source": "sheet",
-    "sales_eur": 135.28
+    "sales_eur": 135.24
    },
    {
     "date": "2026-09-26",
     "orders": 7,
     "sales_usd": 379.65,
     "source": "sheet",
-    "sales_eur": 354.68
+    "sales_eur": 354.58
    },
    {
     "date": "2026-09-27",
     "orders": 2,
     "sales_usd": 189.9,
     "source": "sheet",
-    "sales_eur": 177.41
+    "sales_eur": 177.36
    },
    {
     "date": "2026-09-28",
     "orders": 3,
     "sales_usd": 234.85,
     "source": "sheet",
-    "sales_eur": 219.4
+    "sales_eur": 219.34
    },
    {
     "date": "2026-09-29",
     "orders": 7,
     "sales_usd": 314.65,
     "source": "sheet",
-    "sales_eur": 293.96
+    "sales_eur": 293.87
    },
    {
     "date": "2026-09-30",
     "orders": 5,
     "sales_usd": 289.75,
     "source": "sheet",
-    "sales_eur": 270.69
+    "sales_eur": 270.62
    },
    {
     "date": "2026-10-01",
     "orders": 5,
     "sales_usd": 324.75,
     "source": "sheet",
-    "sales_eur": 303.39
+    "sales_eur": 303.31
    },
    {
     "date": "2026-10-02",
     "orders": 3,
     "sales_usd": 132.39,
     "source": "sheet",
-    "sales_eur": 123.68
+    "sales_eur": 123.65
    },
    {
     "date": "2026-10-03",
     "orders": 7,
     "sales_usd": 404.65,
     "source": "sheet",
-    "sales_eur": 378.04
+    "sales_eur": 377.93
    },
    {
     "date": "2026-10-04",
     "orders": 3,
     "sales_usd": 334.85,
     "source": "sheet",
-    "sales_eur": 312.83
+    "sales_eur": 312.74
    },
    {
     "date": "2026-10-05",
     "orders": 3,
     "sales_usd": 134.85,
     "source": "sheet",
-    "sales_eur": 125.98
+    "sales_eur": 125.95
    },
    {
     "date": "2026-10-06",
     "orders": 18,
     "sales_usd": 1067.1,
     "source": "sheet",
-    "sales_eur": 996.92
+    "sales_eur": 996.64
    },
    {
     "date": "2026-10-07",
     "orders": 6,
     "sales_usd": 369.7,
     "source": "sheet",
-    "sales_eur": 345.38
+    "sales_eur": 345.29
    },
    {
     "date": "2026-10-08",
     "orders": 2,
     "sales_usd": 89.9,
     "source": "sheet",
-    "sales_eur": 83.99
+    "sales_eur": 83.96
    },
    {
     "date": "2026-10-09",
@@ -2186,357 +2193,357 @@
     "orders": 1,
     "sales_usd": 44.95,
     "source": "sheet",
-    "sales_eur": 41.99
+    "sales_eur": 41.98
    },
    {
     "date": "2026-10-11",
     "orders": 3,
     "sales_usd": 434.85,
     "source": "sheet",
-    "sales_eur": 406.25
+    "sales_eur": 406.14
    },
    {
     "date": "2026-10-12",
     "orders": 4,
     "sales_usd": 479.8,
     "source": "sheet",
-    "sales_eur": 448.24
+    "sales_eur": 448.12
    },
    {
     "date": "2026-10-13",
     "orders": 2,
     "sales_usd": 189.9,
     "source": "sheet",
-    "sales_eur": 177.41
+    "sales_eur": 177.36
    },
    {
     "date": "2026-10-14",
     "orders": 6,
     "sales_usd": 259.7,
     "source": "sheet",
-    "sales_eur": 242.62
+    "sales_eur": 242.55
    },
    {
     "date": "2026-10-15",
     "orders": 4,
     "sales_usd": 179.8,
     "source": "sheet",
-    "sales_eur": 167.97
+    "sales_eur": 167.93
    },
    {
     "date": "2026-10-16",
     "orders": 4,
     "sales_usd": 179.8,
     "source": "sheet",
-    "sales_eur": 167.97
+    "sales_eur": 167.93
    },
    {
     "date": "2026-10-17",
     "orders": 4,
     "sales_usd": 169.8,
     "source": "sheet",
-    "sales_eur": 158.63
+    "sales_eur": 158.59
    },
    {
     "date": "2026-10-18",
     "orders": 6,
     "sales_usd": 359.7,
     "source": "sheet",
-    "sales_eur": 336.04
+    "sales_eur": 335.95
    },
    {
     "date": "2026-10-19",
     "orders": 5,
     "sales_usd": 279.75,
     "source": "sheet",
-    "sales_eur": 261.35
+    "sales_eur": 261.28
    },
    {
     "date": "2026-10-20",
     "orders": 5,
     "sales_usd": 489.75,
     "source": "sheet",
-    "sales_eur": 457.54
+    "sales_eur": 457.41
    },
    {
     "date": "2026-10-21",
     "orders": 8,
     "sales_usd": 424.6,
     "source": "sheet",
-    "sales_eur": 396.67
+    "sales_eur": 396.56
    },
    {
     "date": "2026-10-22",
     "orders": 10,
     "sales_usd": 584.5,
     "source": "sheet",
-    "sales_eur": 546.06
+    "sales_eur": 545.9
    },
    {
     "date": "2026-10-23",
     "orders": 7,
     "sales_usd": 232.19,
     "source": "sheet",
-    "sales_eur": 216.92
+    "sales_eur": 216.86
    },
    {
     "date": "2026-10-24",
     "orders": 5,
     "sales_usd": 424.75,
     "source": "sheet",
-    "sales_eur": 396.81
+    "sales_eur": 396.7
    },
    {
     "date": "2026-10-25",
     "orders": 3,
     "sales_usd": 234.85,
     "source": "sheet",
-    "sales_eur": 219.4
+    "sales_eur": 219.34
    },
    {
     "date": "2026-10-26",
     "orders": 3,
     "sales_usd": 234.85,
     "source": "sheet",
-    "sales_eur": 219.4
+    "sales_eur": 219.34
    },
    {
     "date": "2026-10-27",
     "orders": 9,
     "sales_usd": 547.09,
     "source": "sheet",
-    "sales_eur": 511.11
+    "sales_eur": 510.96
    },
    {
     "date": "2026-10-28",
     "orders": 7,
     "sales_usd": 607.45,
     "source": "sheet",
-    "sales_eur": 567.5
+    "sales_eur": 567.34
    },
    {
     "date": "2026-10-29",
     "orders": 3,
     "sales_usd": 199.85,
     "source": "sheet",
-    "sales_eur": 186.71
+    "sales_eur": 186.65
    },
    {
     "date": "2026-10-30",
     "orders": 1,
     "sales_usd": 44.95,
     "source": "sheet",
-    "sales_eur": 41.99
+    "sales_eur": 41.98
    },
    {
     "date": "2026-10-31",
     "orders": 11,
     "sales_usd": 524.45,
     "source": "sheet",
-    "sales_eur": 489.96
+    "sales_eur": 489.82
    },
    {
     "date": "2026-11-01",
     "orders": 5,
     "sales_usd": 189.7,
     "source": "sheet",
-    "sales_eur": 177.22
+    "sales_eur": 177.17
    },
    {
     "date": "2026-11-02",
     "orders": 6,
     "sales_usd": 214.75,
     "source": "sheet",
-    "sales_eur": 200.63
+    "sales_eur": 200.57
    },
    {
     "date": "2026-11-03",
     "orders": 5,
     "sales_usd": 234.7,
     "source": "sheet",
-    "sales_eur": 219.26
+    "sales_eur": 219.2
    },
    {
     "date": "2026-11-04",
     "orders": 6,
     "sales_usd": 234.65,
     "source": "sheet",
-    "sales_eur": 219.22
+    "sales_eur": 219.16
    },
    {
     "date": "2026-11-05",
     "orders": 7,
     "sales_usd": 234.65,
     "source": "sheet",
-    "sales_eur": 219.22
+    "sales_eur": 219.16
    },
    {
     "date": "2026-11-06",
     "orders": 7,
     "sales_usd": 269.65,
     "source": "sheet",
-    "sales_eur": 251.92
+    "sales_eur": 251.84
    },
    {
     "date": "2026-11-07",
     "orders": 1,
     "sales_usd": 44.95,
     "source": "sheet",
-    "sales_eur": 41.99
+    "sales_eur": 41.98
    },
    {
     "date": "2026-11-08",
     "orders": 5,
     "sales_usd": 224.75,
     "source": "sheet",
-    "sales_eur": 209.97
+    "sales_eur": 209.91
    },
    {
     "date": "2026-11-09",
     "orders": 1,
     "sales_usd": 44.95,
     "source": "sheet",
-    "sales_eur": 41.99
+    "sales_eur": 41.98
    },
    {
     "date": "2026-11-10",
     "orders": 5,
     "sales_usd": 224.75,
     "source": "sheet",
-    "sales_eur": 209.97
+    "sales_eur": 209.91
    },
    {
     "date": "2026-11-11",
     "orders": 4,
     "sales_usd": 179.8,
     "source": "sheet",
-    "sales_eur": 167.97
+    "sales_eur": 167.93
    },
    {
     "date": "2026-11-12",
     "orders": 14,
     "sales_usd": 529.3,
     "source": "sheet",
-    "sales_eur": 494.49
+    "sales_eur": 494.35
    },
    {
     "date": "2026-11-13",
     "orders": 7,
     "sales_usd": 259.65,
     "source": "sheet",
-    "sales_eur": 242.57
+    "sales_eur": 242.5
    },
    {
     "date": "2026-11-14",
     "orders": 2,
     "sales_usd": 89.9,
     "source": "sheet",
-    "sales_eur": 83.99
+    "sales_eur": 83.96
    },
    {
     "date": "2026-11-15",
     "orders": 3,
     "sales_usd": 134.85,
     "source": "sheet",
-    "sales_eur": 125.98
+    "sales_eur": 125.95
    },
    {
     "date": "2026-11-16",
     "orders": 7,
     "sales_usd": 279.65,
     "source": "sheet",
-    "sales_eur": 261.26
+    "sales_eur": 261.18
    },
    {
     "date": "2026-11-17",
     "orders": 3,
     "sales_usd": 99.85,
     "source": "sheet",
-    "sales_eur": 93.28
+    "sales_eur": 93.26
    },
    {
     "date": "2026-11-18",
     "orders": 4,
     "sales_usd": 179.8,
     "source": "sheet",
-    "sales_eur": 167.97
+    "sales_eur": 167.93
    },
    {
     "date": "2026-11-19",
     "orders": 10,
     "sales_usd": 352.53,
     "source": "sheet",
-    "sales_eur": 329.34
+    "sales_eur": 329.25
    },
    {
     "date": "2026-11-20",
     "orders": 16,
     "sales_usd": 504.3,
     "source": "sheet",
-    "sales_eur": 471.13
+    "sales_eur": 471.0
    },
    {
     "date": "2026-11-21",
     "orders": 13,
     "sales_usd": 440.36,
     "source": "sheet",
-    "sales_eur": 411.4
+    "sales_eur": 411.28
    },
    {
     "date": "2026-11-22",
     "orders": 12,
     "sales_usd": 405.51,
     "source": "sheet",
-    "sales_eur": 378.84
+    "sales_eur": 378.73
    },
    {
     "date": "2026-11-23",
     "orders": 17,
     "sales_usd": 594.3,
     "source": "sheet",
-    "sales_eur": 555.21
+    "sales_eur": 555.06
    },
    {
     "date": "2026-11-24",
     "orders": 10,
     "sales_usd": 422.53,
     "source": "sheet",
-    "sales_eur": 394.74
+    "sales_eur": 394.63
    },
    {
     "date": "2026-11-25",
     "orders": 5,
     "sales_usd": 224.75,
     "source": "sheet",
-    "sales_eur": 209.97
+    "sales_eur": 209.91
    },
    {
     "date": "2026-11-26",
     "orders": 9,
     "sales_usd": 369.55,
     "source": "sheet",
-    "sales_eur": 345.24
+    "sales_eur": 345.15
    },
    {
     "date": "2026-11-27",
     "orders": 6,
     "sales_usd": 204.7,
     "source": "sheet",
-    "sales_eur": 191.24
+    "sales_eur": 191.18
    },
    {
     "date": "2026-11-28",
     "orders": 1,
     "sales_usd": 34.95,
     "source": "sheet",
-    "sales_eur": 32.65
+    "sales_eur": 32.64
    },
    {
     "date": "2026-11-29",
     "orders": 1,
     "sales_usd": 9.95,
     "source": "sheet",
-    "sales_eur": 9.3
+    "sales_eur": 9.29
    },
    {
     "date": "2026-11-30",
@@ -2557,28 +2564,28 @@
     "orders": 1,
     "sales_usd": 9.95,
     "source": "sheet",
-    "sales_eur": 9.3
+    "sales_eur": 9.29
    },
    {
     "date": "2026-12-03",
     "orders": 1,
     "sales_usd": 44.95,
     "source": "sheet",
-    "sales_eur": 41.99
+    "sales_eur": 41.98
    },
    {
     "date": "2026-12-04",
     "orders": 1,
     "sales_usd": 34.95,
     "source": "sheet",
-    "sales_eur": 32.65
+    "sales_eur": 32.64
    },
    {
     "date": "2026-12-05",
     "orders": 1,
     "sales_usd": 9.95,
     "source": "sheet",
-    "sales_eur": 9.3
+    "sales_eur": 9.29
    },
    {
     "date": "2026-12-06",
@@ -2606,14 +2613,14 @@
     "orders": 3,
     "sales_usd": 99.85,
     "source": "sheet",
-    "sales_eur": 93.28
+    "sales_eur": 93.26
    },
    {
     "date": "2026-12-10",
     "orders": 3,
     "sales_usd": 134.85,
     "source": "sheet",
-    "sales_eur": 125.98
+    "sales_eur": 125.95
    },
    {
     "date": "2026-12-11",
@@ -2627,79 +2634,100 @@
     "orders": 2,
     "sales_usd": 44.9,
     "source": "sheet",
-    "sales_eur": 41.95
+    "sales_eur": 41.94
    },
    {
     "date": "2026-12-13",
     "orders": 8,
     "sales_usd": 289.6,
     "source": "sheet",
-    "sales_eur": 270.55
+    "sales_eur": 270.48
    },
    {
     "date": "2026-12-14",
     "orders": 7,
     "sales_usd": 314.65,
     "source": "sheet",
-    "sales_eur": 293.96
+    "sales_eur": 293.87
    },
    {
     "date": "2026-12-15",
     "orders": 12,
     "sales_usd": 469.4,
     "source": "sheet",
-    "sales_eur": 438.53
+    "sales_eur": 438.4
    },
    {
     "date": "2026-12-16",
     "orders": 12,
     "sales_usd": 453.81,
     "source": "sheet",
-    "sales_eur": 423.96
+    "sales_eur": 423.84
    },
    {
     "date": "2026-12-17",
     "orders": 12,
     "sales_usd": 415.3,
     "source": "sheet",
-    "sales_eur": 387.99
+    "sales_eur": 387.88
+   },
+   {
+    "date": "2026-12-18",
+    "orders": 17,
+    "sales_usd": 582.52,
+    "source": "sheet",
+    "sales_eur": 544.06
+   },
+   {
+    "date": "2026-12-19",
+    "orders": 12,
+    "sales_usd": 479.79,
+    "source": "sheet",
+    "sales_eur": 448.11
+   },
+   {
+    "date": "2026-12-20",
+    "orders": 6,
+    "sales_usd": 242.64,
+    "source": "sheet",
+    "sales_eur": 226.62
    }
   ],
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-20",
   "pending": false,
   "fx_used": {
-   "usd_per_eur": 1.0704,
-   "date": "2026-12-18",
+   "usd_per_eur": 1.0707,
+   "date": "2026-12-21",
    "source": "ECB eurofxref-daily"
   },
   "note": "Amazon US gross sales per day in USD, typed into the sheet from Seller Central > Business Reports, converted at the ECB reference rate on the day the portal refreshed. No rows yet = no number shown; nothing is estimated.",
   "by_period": {
    "7d": {
-    "orders": 43,
-    "sales_usd": 1653.16,
-    "sales_eur": 1544.44,
-    "days_covered": 4,
+    "orders": 71,
+    "sales_usd": 2643.46,
+    "sales_eur": 2468.91,
+    "days_covered": 6,
     "days_total": 7
    },
    "30d": {
-    "orders": 141,
-    "sales_usd": 5068.56,
-    "sales_eur": 4735.21,
-    "days_covered": 27,
+    "orders": 163,
+    "sales_usd": 5933.15,
+    "sales_eur": 5541.38,
+    "days_covered": 29,
     "days_total": 30
    },
    "thismonth": {
-    "orders": 65,
-    "sales_usd": 2342.06,
-    "sales_eur": 2188.03,
-    "days_covered": 17,
-    "days_total": 20
+    "orders": 100,
+    "sales_usd": 3647.01,
+    "sales_eur": 3406.2,
+    "days_covered": 20,
+    "days_total": 21
    },
    "90d": {
-    "orders": 445,
-    "sales_usd": 21134.81,
-    "sales_eur": 19744.75,
-    "days_covered": 84,
+    "orders": 480,
+    "sales_usd": 22439.76,
+    "sales_eur": 20958.02,
+    "days_covered": 87,
     "days_total": 90
    },
    "yesterday": {
@@ -2713,26 +2741,15 @@
   "sheet_id": "1BhaN6Xq8_K41ufkE0ypeU6CA-HLKbpgVBmd_leEmwx0",
   "source_mix": {
    "spapi": 0,
-   "sheet": 84
+   "sheet": 87
   },
-  "sheet_read_at": "2026-12-21T05:15:53+00:00"
+  "sheet_read_at": "2026-12-22T05:15:29+00:00"
  },
  "roas_series": {
-  "as_of": "2026-12-20",
+  "as_of": "2026-12-21",
   "sek_per_eur": 11.4,
   "note": "Per day, Stockholm time. Meta ROAS is the account's own attributed purchase value over spend. Blended = the store's whole Shopify revenue (all channels) over Meta spend; Google Ads has been paused since 12 Sep. SEK per EUR 11.4. Amazon joins the blended figure the day the sheet has a row for that date.",
   "days": [
-   {
-    "date": "2026-11-21",
-    "meta_spend_sek": 3258.33,
-    "meta_roas": 1.9,
-    "meta_purchases": 7,
-    "shopify_orders": 13,
-    "shopify_rev_eur": 1060.11,
-    "amazon_rev_eur": 411.4,
-    "blended_mer": 3.71,
-    "blended_mer_total": 5.15
-   },
    {
     "date": "2026-11-22",
     "meta_spend_sek": 4953.71,
@@ -2740,7 +2757,7 @@
     "meta_purchases": 6,
     "shopify_orders": 11,
     "shopify_rev_eur": 690.27,
-    "amazon_rev_eur": 378.84,
+    "amazon_rev_eur": 378.73,
     "blended_mer": 1.59,
     "blended_mer_total": 2.46
    },
@@ -2751,7 +2768,7 @@
     "meta_purchases": 4,
     "shopify_orders": 12,
     "shopify_rev_eur": 765.03,
-    "amazon_rev_eur": 555.21,
+    "amazon_rev_eur": 555.06,
     "blended_mer": 2.4,
     "blended_mer_total": 4.15
    },
@@ -2762,7 +2779,7 @@
     "meta_purchases": 4,
     "shopify_orders": 10,
     "shopify_rev_eur": 549.49,
-    "amazon_rev_eur": 394.74,
+    "amazon_rev_eur": 394.63,
     "blended_mer": 1.83,
     "blended_mer_total": 3.15
    },
@@ -2773,7 +2790,7 @@
     "meta_purchases": 7,
     "shopify_orders": 8,
     "shopify_rev_eur": 558.1,
-    "amazon_rev_eur": 209.97,
+    "amazon_rev_eur": 209.91,
     "blended_mer": 2.26,
     "blended_mer_total": 3.11
    },
@@ -2784,7 +2801,7 @@
     "meta_purchases": 3,
     "shopify_orders": 9,
     "shopify_rev_eur": 589.53,
-    "amazon_rev_eur": 345.24,
+    "amazon_rev_eur": 345.15,
     "blended_mer": 2.11,
     "blended_mer_total": 3.34
    },
@@ -2795,7 +2812,7 @@
     "meta_purchases": 7,
     "shopify_orders": 20,
     "shopify_rev_eur": 1825.24,
-    "amazon_rev_eur": 191.24,
+    "amazon_rev_eur": 191.18,
     "blended_mer": 7.15,
     "blended_mer_total": 7.89
    },
@@ -2806,7 +2823,7 @@
     "meta_purchases": 7,
     "shopify_orders": 18,
     "shopify_rev_eur": 1378.67,
-    "amazon_rev_eur": 32.65,
+    "amazon_rev_eur": 32.64,
     "blended_mer": 5.64,
     "blended_mer_total": 5.78
    },
@@ -2817,7 +2834,7 @@
     "meta_purchases": 4,
     "shopify_orders": 9,
     "shopify_rev_eur": 675.6,
-    "amazon_rev_eur": 9.3,
+    "amazon_rev_eur": 9.29,
     "blended_mer": 2.34,
     "blended_mer_total": 2.37
    },
@@ -2850,7 +2867,7 @@
     "meta_purchases": 8,
     "shopify_orders": 11,
     "shopify_rev_eur": 1110.52,
-    "amazon_rev_eur": 9.3,
+    "amazon_rev_eur": 9.29,
     "blended_mer": 5.51,
     "blended_mer_total": 5.56
    },
@@ -2861,7 +2878,7 @@
     "meta_purchases": 8,
     "shopify_orders": 15,
     "shopify_rev_eur": 945.23,
-    "amazon_rev_eur": 41.99,
+    "amazon_rev_eur": 41.98,
     "blended_mer": 3.65,
     "blended_mer_total": 3.81
    },
@@ -2872,7 +2889,7 @@
     "meta_purchases": 8,
     "shopify_orders": 8,
     "shopify_rev_eur": 370.96,
-    "amazon_rev_eur": 32.65,
+    "amazon_rev_eur": 32.64,
     "blended_mer": 1.21,
     "blended_mer_total": 1.32
    },
@@ -2883,7 +2900,7 @@
     "meta_purchases": 12,
     "shopify_orders": 14,
     "shopify_rev_eur": 1216.03,
-    "amazon_rev_eur": 9.3,
+    "amazon_rev_eur": 9.29,
     "blended_mer": 4.37,
     "blended_mer_total": 4.41
    },
@@ -2914,11 +2931,11 @@
     "meta_spend_sek": 3611.84,
     "meta_roas": 1.99,
     "meta_purchases": 10,
-    "shopify_orders": 17,
-    "shopify_rev_eur": 876.16,
+    "shopify_orders": 16,
+    "shopify_rev_eur": 832.06,
     "amazon_rev_eur": 0.0,
-    "blended_mer": 2.77,
-    "blended_mer_total": 2.77
+    "blended_mer": 2.63,
+    "blended_mer_total": 2.63
    },
    {
     "date": "2026-12-09",
@@ -2927,7 +2944,7 @@
     "meta_purchases": 7,
     "shopify_orders": 13,
     "shopify_rev_eur": 1066.57,
-    "amazon_rev_eur": 93.28,
+    "amazon_rev_eur": 93.26,
     "blended_mer": 4.11,
     "blended_mer_total": 4.47
    },
@@ -2938,7 +2955,7 @@
     "meta_purchases": 12,
     "shopify_orders": 22,
     "shopify_rev_eur": 1669.98,
-    "amazon_rev_eur": 125.98,
+    "amazon_rev_eur": 125.95,
     "blended_mer": 6.02,
     "blended_mer_total": 6.47
    },
@@ -2960,7 +2977,7 @@
     "meta_purchases": 13,
     "shopify_orders": 18,
     "shopify_rev_eur": 1395.43,
-    "amazon_rev_eur": 41.95,
+    "amazon_rev_eur": 41.94,
     "blended_mer": 5.09,
     "blended_mer_total": 5.25
    },
@@ -2971,7 +2988,7 @@
     "meta_purchases": 13,
     "shopify_orders": 19,
     "shopify_rev_eur": 1460.33,
-    "amazon_rev_eur": 270.55,
+    "amazon_rev_eur": 270.48,
     "blended_mer": 3.82,
     "blended_mer_total": 4.53
    },
@@ -2982,7 +2999,7 @@
     "meta_purchases": 8,
     "shopify_orders": 14,
     "shopify_rev_eur": 1019.38,
-    "amazon_rev_eur": 293.96,
+    "amazon_rev_eur": 293.87,
     "blended_mer": 3.55,
     "blended_mer_total": 4.58
    },
@@ -2993,7 +3010,7 @@
     "meta_purchases": 20,
     "shopify_orders": 31,
     "shopify_rev_eur": 2424.02,
-    "amazon_rev_eur": 438.53,
+    "amazon_rev_eur": 438.4,
     "blended_mer": 6.75,
     "blended_mer_total": 7.97
    },
@@ -3004,7 +3021,7 @@
     "meta_purchases": 15,
     "shopify_orders": 18,
     "shopify_rev_eur": 1590.77,
-    "amazon_rev_eur": 423.96,
+    "amazon_rev_eur": 423.84,
     "blended_mer": 3.63,
     "blended_mer_total": 4.6
    },
@@ -3015,7 +3032,7 @@
     "meta_purchases": 9,
     "shopify_orders": 14,
     "shopify_rev_eur": 1508.44,
-    "amazon_rev_eur": 387.99,
+    "amazon_rev_eur": 387.88,
     "blended_mer": 4.35,
     "blended_mer_total": 5.47
    },
@@ -3026,30 +3043,41 @@
     "meta_purchases": 7,
     "shopify_orders": 9,
     "shopify_rev_eur": 742.82,
-    "amazon_rev_eur": null,
+    "amazon_rev_eur": 544.06,
     "blended_mer": 2.14,
-    "blended_mer_total": null
+    "blended_mer_total": 3.71
    },
    {
     "date": "2026-12-19",
-    "meta_spend_sek": 3622.48,
+    "meta_spend_sek": 3623.21,
     "meta_roas": 3.88,
     "meta_purchases": 13,
     "shopify_orders": 16,
     "shopify_rev_eur": 1416.8,
-    "amazon_rev_eur": null,
+    "amazon_rev_eur": 448.11,
     "blended_mer": 4.46,
-    "blended_mer_total": null
+    "blended_mer_total": 5.87
    },
    {
     "date": "2026-12-20",
-    "meta_spend_sek": 4304.33,
-    "meta_roas": 1.91,
+    "meta_spend_sek": 4326.5,
+    "meta_roas": 1.9,
     "meta_purchases": 11,
     "shopify_orders": 13,
     "shopify_rev_eur": 1013.86,
+    "amazon_rev_eur": 226.62,
+    "blended_mer": 2.67,
+    "blended_mer_total": 3.27
+   },
+   {
+    "date": "2026-12-21",
+    "meta_spend_sek": 3331.69,
+    "meta_roas": 2.14,
+    "meta_purchases": 7,
+    "shopify_orders": 12,
+    "shopify_rev_eur": 768.16,
     "amazon_rev_eur": null,
-    "blended_mer": 2.69,
+    "blended_mer": 2.63,
     "blended_mer_total": null
    }
   ]
@@ -3058,7 +3086,7 @@
   "windows": {
    "test": {
     "start": "2026-10-07",
-    "end": "2026-12-20",
+    "end": "2026-12-21",
     "arms": [
      {
       "arm": "dark_checkout",
@@ -3075,12 +3103,12 @@
       "arm": "dark_cart",
       "name": "Dark cart",
       "path": "/lp/v3",
-      "sessions": 979,
+      "sessions": 980,
       "ga_purchases": 13,
       "orders": 11,
       "revenue_eur": 1189.8,
       "conv_pct": 1.12,
-      "eur_per_100": 121.53
+      "eur_per_100": 121.41
      },
      {
       "arm": "light_checkout",
@@ -3113,8 +3141,8 @@
      },
      {
       "arm": "shopify_lying-pirates-lp",
-      "orders": 33,
-      "revenue_eur": 3143.3
+      "orders": 40,
+      "revenue_eur": 3694.13
      },
      {
       "arm": "campaign_bb_it_gift",
@@ -3207,14 +3235,14 @@
       "revenue_eur": 241.19
      },
      {
+      "arm": "campaign_bb_uk_3for2",
+      "orders": 6,
+      "revenue_eur": 213.59
+     },
+     {
       "arm": "campaign_bb_au_3for2",
       "orders": 3,
       "revenue_eur": 195.88
-     },
-     {
-      "arm": "campaign_bb_uk_3for2",
-      "orders": 5,
-      "revenue_eur": 190.53
      },
      {
       "arm": "campaign_bb_eu",
@@ -3269,8 +3297,8 @@
     ]
    },
    "7d": {
-    "start": "2026-12-14",
-    "end": "2026-12-20",
+    "start": "2026-12-15",
+    "end": "2026-12-21",
     "arms": [
      {
       "arm": "dark_checkout",
@@ -3287,7 +3315,7 @@
       "arm": "dark_cart",
       "name": "Dark cart",
       "path": "/lp/v3",
-      "sessions": 12,
+      "sessions": 10,
       "ga_purchases": 0,
       "orders": 0,
       "revenue_eur": 0.0,
@@ -3309,7 +3337,7 @@
       "arm": "light_cart",
       "name": "Light cart",
       "path": "/lp/Q4v2",
-      "sessions": 9,
+      "sessions": 7,
       "ga_purchases": 0,
       "orders": 0,
       "revenue_eur": 0.0,
@@ -3320,18 +3348,23 @@
     "campaign": [
      {
       "arm": "shopify_lying-pirates-lp",
-      "orders": 33,
-      "revenue_eur": 3143.3
+      "orders": 40,
+      "revenue_eur": 3694.13
      },
      {
       "arm": "shopify_lying-pirates-sale",
-      "orders": 21,
-      "revenue_eur": 1697.87
+      "orders": 14,
+      "revenue_eur": 989.55
      },
      {
       "arm": "shopify_lying-pirates-sale-au",
       "orders": 3,
       "revenue_eur": 242.09
+     },
+     {
+      "arm": "campaign_bb_uk_3for2",
+      "orders": 1,
+      "revenue_eur": 23.06
      }
     ]
    }
