@@ -1,42 +1,42 @@
 {
- "generated_at": "2026-12-23",
+ "generated_at": "2026-12-24",
  "launch_date": "2026-10-06",
  "ks_launch_date": "2026-11-03",
  "ks_goal_sek": 10948,
  "sources": {
   "signups": {
-   "as_of": "2026-12-23",
-   "pulled": "2026-12-23"
+   "as_of": "2026-12-24",
+   "pulled": "2026-12-24"
   },
   "ga": {
-   "as_of": "2026-12-23",
-   "pulled": "2026-12-23"
+   "as_of": "2026-12-24",
+   "pulled": "2026-12-24"
   },
   "ads": {
    "as_of": "2026-11-03",
-   "pulled": "2026-12-23"
+   "pulled": "2026-12-24"
   },
   "ks_ads": {
    "as_of": "2026-11-20",
-   "pulled": "2026-12-23"
+   "pulled": "2026-12-24"
   },
   "ks_followers": {
    "as_of": "2026-11-03",
-   "pulled": "2026-12-23",
+   "pulled": "2026-12-24",
    "note": "Kickstarter shows backers instead of followers since the launch on 2026-11-03"
   },
   "ks_campaign": {
    "as_of": "2026-11-28",
-   "pulled": "2026-12-23"
+   "pulled": "2026-12-24"
   },
   "ks_pageviews": {
    "as_of": "2026-10-23",
-   "pulled": "2026-12-23"
+   "pulled": "2026-12-24"
   }
  },
  "days": [
   {
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "signups": 0,
    "waitlist_total": 794,
    "waitlist_blacklisted": 48,
@@ -64,6 +64,32 @@
    "partial": true
   },
   {
+   "date": "2026-12-23",
+   "signups": 0,
+   "waitlist_total": 794,
+   "waitlist_blacklisted": 48,
+   "ks_followers": null,
+   "ks_pageviews": null,
+   "ks_ga_sessions": 1,
+   "ga_sessions": 1,
+   "ga_users": 1,
+   "avg_session_sec": 21,
+   "ad_spend_sek": null,
+   "ad_clicks": null,
+   "ks_backers": null,
+   "ks_pledged_sek": null,
+   "ks_pct_funded": null,
+   "ks_ad_spend_sek": null,
+   "ks_ad_clicks": null,
+   "film_starts": 0,
+   "film_completes": 0,
+   "reel_starts": 0,
+   "reel_completes": 0,
+   "demo_starts": 0,
+   "demo_completes": 0,
+   "demo_star_clicks": 0
+  },
+  {
    "date": "2026-12-22",
    "signups": 0,
    "waitlist_total": 794,
@@ -73,7 +99,7 @@
    "ks_ga_sessions": 1,
    "ga_sessions": 2,
    "ga_users": 2,
-   "avg_session_sec": 46,
+   "avg_session_sec": 56,
    "ad_spend_sek": null,
    "ad_clicks": null,
    "ks_backers": null,
@@ -2210,7 +2236,7 @@
   {
    "source": "google",
    "medium": "organic",
-   "sessions": 96
+   "sessions": 97
   },
   {
    "source": "ig",
@@ -2240,7 +2266,7 @@
   {
    "source": "(not set)",
    "medium": "(not set)",
-   "sessions": 38
+   "sessions": 37
   },
   {
    "source": "l.facebook.com",
