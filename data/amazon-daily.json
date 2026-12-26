@@ -635,17 +635,17 @@
  "note": "Amazon US gross sales per day in USD, typed into the sheet from Seller Central > Business Reports, converted at the ECB reference rate on the day the portal refreshed. No rows yet = no number shown; nothing is estimated.",
  "by_period": {
   "7d": {
-   "orders": 53,
-   "sales_usd": 1976.4,
-   "sales_eur": 1847.97,
-   "days_covered": 5,
+   "orders": 36,
+   "sales_usd": 1393.88,
+   "sales_eur": 1303.3,
+   "days_covered": 4,
    "days_total": 7
   },
   "30d": {
-   "orders": 142,
-   "sales_usd": 5182.26,
-   "sales_eur": 4845.5,
-   "days_covered": 28,
+   "orders": 137,
+   "sales_usd": 4957.51,
+   "sales_eur": 4635.36,
+   "days_covered": 27,
    "days_total": 30
   },
   "thismonth": {
@@ -653,13 +653,13 @@
    "sales_usd": 4318.46,
    "sales_eur": 4037.83,
    "days_covered": 22,
-   "days_total": 24
+   "days_total": 25
   },
   "90d": {
-   "orders": 494,
-   "sales_usd": 22966.41,
-   "sales_eur": 21474.0,
-   "days_covered": 88,
+   "orders": 487,
+   "sales_usd": 22586.76,
+   "sales_eur": 21119.02,
+   "days_covered": 87,
    "days_total": 90
   },
   "yesterday": {
@@ -675,5 +675,5 @@
   "spapi": 0,
   "sheet": 89
  },
- "sheet_read_at": "2026-12-25T05:15:34+00:00"
+ "sheet_read_at": "2026-12-26T05:16:17+00:00"
 }
