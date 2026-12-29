@@ -6,98 +6,98 @@
    "orders": 4,
    "sales_usd": 144.8,
    "source": "sheet",
-   "sales_eur": 135.39
+   "sales_eur": 135.62
   },
   {
    "date": "2026-09-26",
    "orders": 7,
    "sales_usd": 379.65,
    "source": "sheet",
-   "sales_eur": 354.98
+   "sales_eur": 355.58
   },
   {
    "date": "2026-09-27",
    "orders": 2,
    "sales_usd": 189.9,
    "source": "sheet",
-   "sales_eur": 177.56
+   "sales_eur": 177.86
   },
   {
    "date": "2026-09-28",
    "orders": 3,
    "sales_usd": 234.85,
    "source": "sheet",
-   "sales_eur": 219.59
+   "sales_eur": 219.96
   },
   {
    "date": "2026-09-29",
    "orders": 7,
    "sales_usd": 314.65,
    "source": "sheet",
-   "sales_eur": 294.2
+   "sales_eur": 294.7
   },
   {
    "date": "2026-09-30",
    "orders": 5,
    "sales_usd": 289.75,
    "source": "sheet",
-   "sales_eur": 270.92
+   "sales_eur": 271.38
   },
   {
    "date": "2026-10-01",
    "orders": 5,
    "sales_usd": 324.75,
    "source": "sheet",
-   "sales_eur": 303.65
+   "sales_eur": 304.16
   },
   {
    "date": "2026-10-02",
    "orders": 3,
    "sales_usd": 132.39,
    "source": "sheet",
-   "sales_eur": 123.79
+   "sales_eur": 124.0
   },
   {
    "date": "2026-10-03",
    "orders": 7,
    "sales_usd": 404.65,
    "source": "sheet",
-   "sales_eur": 378.35
+   "sales_eur": 378.99
   },
   {
    "date": "2026-10-04",
    "orders": 3,
    "sales_usd": 334.85,
    "source": "sheet",
-   "sales_eur": 313.09
+   "sales_eur": 313.62
   },
   {
    "date": "2026-10-05",
    "orders": 3,
    "sales_usd": 134.85,
    "source": "sheet",
-   "sales_eur": 126.09
+   "sales_eur": 126.3
   },
   {
    "date": "2026-10-06",
    "orders": 18,
    "sales_usd": 1067.1,
    "source": "sheet",
-   "sales_eur": 997.76
+   "sales_eur": 999.44
   },
   {
    "date": "2026-10-07",
    "orders": 6,
    "sales_usd": 369.7,
    "source": "sheet",
-   "sales_eur": 345.68
+   "sales_eur": 346.26
   },
   {
    "date": "2026-10-08",
    "orders": 2,
    "sales_usd": 89.9,
    "source": "sheet",
-   "sales_eur": 84.06
+   "sales_eur": 84.2
   },
   {
    "date": "2026-10-09",
@@ -111,364 +111,364 @@
    "orders": 1,
    "sales_usd": 44.95,
    "source": "sheet",
-   "sales_eur": 42.03
+   "sales_eur": 42.1
   },
   {
    "date": "2026-10-11",
    "orders": 3,
    "sales_usd": 434.85,
    "source": "sheet",
-   "sales_eur": 406.59
+   "sales_eur": 407.28
   },
   {
    "date": "2026-10-12",
    "orders": 4,
    "sales_usd": 479.8,
    "source": "sheet",
-   "sales_eur": 448.62
+   "sales_eur": 449.38
   },
   {
    "date": "2026-10-13",
    "orders": 2,
    "sales_usd": 189.9,
    "source": "sheet",
-   "sales_eur": 177.56
+   "sales_eur": 177.86
   },
   {
    "date": "2026-10-14",
    "orders": 6,
    "sales_usd": 259.7,
    "source": "sheet",
-   "sales_eur": 242.82
+   "sales_eur": 243.23
   },
   {
    "date": "2026-10-15",
    "orders": 4,
    "sales_usd": 179.8,
    "source": "sheet",
-   "sales_eur": 168.12
+   "sales_eur": 168.4
   },
   {
    "date": "2026-10-16",
    "orders": 4,
    "sales_usd": 179.8,
    "source": "sheet",
-   "sales_eur": 168.12
+   "sales_eur": 168.4
   },
   {
    "date": "2026-10-17",
    "orders": 4,
    "sales_usd": 169.8,
    "source": "sheet",
-   "sales_eur": 158.77
+   "sales_eur": 159.03
   },
   {
    "date": "2026-10-18",
    "orders": 6,
    "sales_usd": 359.7,
    "source": "sheet",
-   "sales_eur": 336.33
+   "sales_eur": 336.89
   },
   {
    "date": "2026-10-19",
    "orders": 5,
    "sales_usd": 279.75,
    "source": "sheet",
-   "sales_eur": 261.57
+   "sales_eur": 262.01
   },
   {
    "date": "2026-10-20",
    "orders": 5,
    "sales_usd": 489.75,
    "source": "sheet",
-   "sales_eur": 457.92
+   "sales_eur": 458.7
   },
   {
    "date": "2026-10-21",
    "orders": 8,
    "sales_usd": 424.6,
    "source": "sheet",
-   "sales_eur": 397.01
+   "sales_eur": 397.68
   },
   {
    "date": "2026-10-22",
    "orders": 10,
    "sales_usd": 584.5,
    "source": "sheet",
-   "sales_eur": 546.52
+   "sales_eur": 547.44
   },
   {
    "date": "2026-10-23",
    "orders": 7,
    "sales_usd": 232.19,
    "source": "sheet",
-   "sales_eur": 217.1
+   "sales_eur": 217.47
   },
   {
    "date": "2026-10-24",
    "orders": 5,
    "sales_usd": 424.75,
    "source": "sheet",
-   "sales_eur": 397.15
+   "sales_eur": 397.82
   },
   {
    "date": "2026-10-25",
    "orders": 3,
    "sales_usd": 234.85,
    "source": "sheet",
-   "sales_eur": 219.59
+   "sales_eur": 219.96
   },
   {
    "date": "2026-10-26",
    "orders": 3,
    "sales_usd": 234.85,
    "source": "sheet",
-   "sales_eur": 219.59
+   "sales_eur": 219.96
   },
   {
    "date": "2026-10-27",
    "orders": 9,
    "sales_usd": 547.09,
    "source": "sheet",
-   "sales_eur": 511.54
+   "sales_eur": 512.4
   },
   {
    "date": "2026-10-28",
    "orders": 7,
    "sales_usd": 607.45,
    "source": "sheet",
-   "sales_eur": 567.98
+   "sales_eur": 568.93
   },
   {
    "date": "2026-10-29",
    "orders": 3,
    "sales_usd": 199.85,
    "source": "sheet",
-   "sales_eur": 186.86
+   "sales_eur": 187.18
   },
   {
    "date": "2026-10-30",
    "orders": 1,
    "sales_usd": 44.95,
    "source": "sheet",
-   "sales_eur": 42.03
+   "sales_eur": 42.1
   },
   {
    "date": "2026-10-31",
    "orders": 11,
    "sales_usd": 524.45,
    "source": "sheet",
-   "sales_eur": 490.37
+   "sales_eur": 491.2
   },
   {
    "date": "2026-11-01",
    "orders": 5,
    "sales_usd": 189.7,
    "source": "sheet",
-   "sales_eur": 177.37
+   "sales_eur": 177.67
   },
   {
    "date": "2026-11-02",
    "orders": 6,
    "sales_usd": 214.75,
    "source": "sheet",
-   "sales_eur": 200.79
+   "sales_eur": 201.13
   },
   {
    "date": "2026-11-03",
    "orders": 5,
    "sales_usd": 234.7,
    "source": "sheet",
-   "sales_eur": 219.45
+   "sales_eur": 219.82
   },
   {
    "date": "2026-11-04",
    "orders": 6,
    "sales_usd": 234.65,
    "source": "sheet",
-   "sales_eur": 219.4
+   "sales_eur": 219.77
   },
   {
    "date": "2026-11-05",
    "orders": 7,
    "sales_usd": 234.65,
    "source": "sheet",
-   "sales_eur": 219.4
+   "sales_eur": 219.77
   },
   {
    "date": "2026-11-06",
    "orders": 7,
    "sales_usd": 269.65,
    "source": "sheet",
-   "sales_eur": 252.13
+   "sales_eur": 252.55
   },
   {
    "date": "2026-11-07",
    "orders": 1,
    "sales_usd": 44.95,
    "source": "sheet",
-   "sales_eur": 42.03
+   "sales_eur": 42.1
   },
   {
    "date": "2026-11-08",
    "orders": 5,
    "sales_usd": 224.75,
    "source": "sheet",
-   "sales_eur": 210.14
+   "sales_eur": 210.5
   },
   {
    "date": "2026-11-09",
    "orders": 1,
    "sales_usd": 44.95,
    "source": "sheet",
-   "sales_eur": 42.03
+   "sales_eur": 42.1
   },
   {
    "date": "2026-11-10",
    "orders": 5,
    "sales_usd": 224.75,
    "source": "sheet",
-   "sales_eur": 210.14
+   "sales_eur": 210.5
   },
   {
    "date": "2026-11-11",
    "orders": 4,
    "sales_usd": 179.8,
    "source": "sheet",
-   "sales_eur": 168.12
+   "sales_eur": 168.4
   },
   {
    "date": "2026-11-12",
    "orders": 14,
    "sales_usd": 529.3,
    "source": "sheet",
-   "sales_eur": 494.9
+   "sales_eur": 495.74
   },
   {
    "date": "2026-11-13",
    "orders": 7,
    "sales_usd": 259.65,
    "source": "sheet",
-   "sales_eur": 242.78
+   "sales_eur": 243.19
   },
   {
    "date": "2026-11-14",
    "orders": 2,
    "sales_usd": 89.9,
    "source": "sheet",
-   "sales_eur": 84.06
+   "sales_eur": 84.2
   },
   {
    "date": "2026-11-15",
    "orders": 3,
    "sales_usd": 134.85,
    "source": "sheet",
-   "sales_eur": 126.09
+   "sales_eur": 126.3
   },
   {
    "date": "2026-11-16",
    "orders": 7,
    "sales_usd": 279.65,
    "source": "sheet",
-   "sales_eur": 261.48
+   "sales_eur": 261.92
   },
   {
    "date": "2026-11-17",
    "orders": 3,
    "sales_usd": 99.85,
    "source": "sheet",
-   "sales_eur": 93.36
+   "sales_eur": 93.52
   },
   {
    "date": "2026-11-18",
    "orders": 4,
    "sales_usd": 179.8,
    "source": "sheet",
-   "sales_eur": 168.12
+   "sales_eur": 168.4
   },
   {
    "date": "2026-11-19",
    "orders": 10,
    "sales_usd": 352.53,
    "source": "sheet",
-   "sales_eur": 329.62
+   "sales_eur": 330.18
   },
   {
    "date": "2026-11-20",
    "orders": 16,
    "sales_usd": 504.3,
    "source": "sheet",
-   "sales_eur": 471.53
+   "sales_eur": 472.32
   },
   {
    "date": "2026-11-21",
    "orders": 13,
    "sales_usd": 440.36,
    "source": "sheet",
-   "sales_eur": 411.74
+   "sales_eur": 412.44
   },
   {
    "date": "2026-11-22",
    "orders": 12,
    "sales_usd": 405.51,
    "source": "sheet",
-   "sales_eur": 379.16
+   "sales_eur": 379.8
   },
   {
    "date": "2026-11-23",
    "orders": 17,
    "sales_usd": 594.3,
    "source": "sheet",
-   "sales_eur": 555.68
+   "sales_eur": 556.62
   },
   {
    "date": "2026-11-24",
    "orders": 10,
    "sales_usd": 422.53,
    "source": "sheet",
-   "sales_eur": 395.07
+   "sales_eur": 395.74
   },
   {
    "date": "2026-11-25",
    "orders": 5,
    "sales_usd": 224.75,
    "source": "sheet",
-   "sales_eur": 210.14
+   "sales_eur": 210.5
   },
   {
    "date": "2026-11-26",
    "orders": 9,
    "sales_usd": 369.55,
    "source": "sheet",
-   "sales_eur": 345.54
+   "sales_eur": 346.12
   },
   {
    "date": "2026-11-27",
    "orders": 6,
    "sales_usd": 204.7,
    "source": "sheet",
-   "sales_eur": 191.4
+   "sales_eur": 191.72
   },
   {
    "date": "2026-11-28",
    "orders": 1,
    "sales_usd": 34.95,
    "source": "sheet",
-   "sales_eur": 32.68
+   "sales_eur": 32.73
   },
   {
    "date": "2026-11-29",
    "orders": 1,
    "sales_usd": 9.95,
    "source": "sheet",
-   "sales_eur": 9.3
+   "sales_eur": 9.32
   },
   {
    "date": "2026-11-30",
    "orders": 2,
    "sales_usd": 19.9,
    "source": "sheet",
-   "sales_eur": 18.61
+   "sales_eur": 18.64
   },
   {
    "date": "2026-12-01",
@@ -482,35 +482,35 @@
    "orders": 1,
    "sales_usd": 9.95,
    "source": "sheet",
-   "sales_eur": 9.3
+   "sales_eur": 9.32
   },
   {
    "date": "2026-12-03",
    "orders": 1,
    "sales_usd": 44.95,
    "source": "sheet",
-   "sales_eur": 42.03
+   "sales_eur": 42.1
   },
   {
    "date": "2026-12-04",
    "orders": 1,
    "sales_usd": 34.95,
    "source": "sheet",
-   "sales_eur": 32.68
+   "sales_eur": 32.73
   },
   {
    "date": "2026-12-05",
    "orders": 1,
    "sales_usd": 9.95,
    "source": "sheet",
-   "sales_eur": 9.3
+   "sales_eur": 9.32
   },
   {
    "date": "2026-12-06",
    "orders": 2,
    "sales_usd": 19.9,
    "source": "sheet",
-   "sales_eur": 18.61
+   "sales_eur": 18.64
   },
   {
    "date": "2026-12-07",
@@ -531,14 +531,14 @@
    "orders": 3,
    "sales_usd": 99.85,
    "source": "sheet",
-   "sales_eur": 93.36
+   "sales_eur": 93.52
   },
   {
    "date": "2026-12-10",
    "orders": 3,
    "sales_usd": 134.85,
    "source": "sheet",
-   "sales_eur": 126.09
+   "sales_eur": 126.3
   },
   {
    "date": "2026-12-11",
@@ -552,114 +552,149 @@
    "orders": 2,
    "sales_usd": 44.9,
    "source": "sheet",
-   "sales_eur": 41.98
+   "sales_eur": 42.05
   },
   {
    "date": "2026-12-13",
    "orders": 8,
    "sales_usd": 289.6,
    "source": "sheet",
-   "sales_eur": 270.78
+   "sales_eur": 271.24
   },
   {
    "date": "2026-12-14",
    "orders": 7,
    "sales_usd": 314.65,
    "source": "sheet",
-   "sales_eur": 294.2
+   "sales_eur": 294.7
   },
   {
    "date": "2026-12-15",
    "orders": 12,
    "sales_usd": 469.4,
    "source": "sheet",
-   "sales_eur": 438.9
+   "sales_eur": 439.64
   },
   {
    "date": "2026-12-16",
    "orders": 12,
    "sales_usd": 453.81,
    "source": "sheet",
-   "sales_eur": 424.32
+   "sales_eur": 425.04
   },
   {
    "date": "2026-12-17",
    "orders": 12,
    "sales_usd": 415.3,
    "source": "sheet",
-   "sales_eur": 388.31
+   "sales_eur": 388.97
   },
   {
    "date": "2026-12-18",
    "orders": 17,
    "sales_usd": 582.52,
    "source": "sheet",
-   "sales_eur": 544.67
+   "sales_eur": 545.58
   },
   {
    "date": "2026-12-19",
    "orders": 12,
    "sales_usd": 479.79,
    "source": "sheet",
-   "sales_eur": 448.61
+   "sales_eur": 449.37
   },
   {
    "date": "2026-12-20",
    "orders": 6,
    "sales_usd": 242.64,
    "source": "sheet",
-   "sales_eur": 226.87
+   "sales_eur": 227.25
   },
   {
    "date": "2026-12-21",
    "orders": 13,
    "sales_usd": 464.74,
    "source": "sheet",
-   "sales_eur": 434.54
+   "sales_eur": 435.27
   },
   {
    "date": "2026-12-22",
    "orders": 5,
    "sales_usd": 206.71,
    "source": "sheet",
-   "sales_eur": 193.28
+   "sales_eur": 193.6
+  },
+  {
+   "date": "2026-12-23",
+   "orders": 7,
+   "sales_usd": 243.59,
+   "source": "sheet",
+   "sales_eur": 228.14
+  },
+  {
+   "date": "2026-12-24",
+   "orders": 9,
+   "sales_usd": 315.47,
+   "source": "sheet",
+   "sales_eur": 295.47
+  },
+  {
+   "date": "2026-12-25",
+   "orders": 9,
+   "sales_usd": 324.29,
+   "source": "sheet",
+   "sales_eur": 303.73
+  },
+  {
+   "date": "2026-12-26",
+   "orders": 10,
+   "sales_usd": 325.42,
+   "source": "sheet",
+   "sales_eur": 304.79
+  },
+  {
+   "date": "2026-12-27",
+   "orders": 5,
+   "sales_usd": 162.71,
+   "source": "sheet",
+   "sales_eur": 152.39
   }
  ],
- "as_of": "2026-12-22",
+ "as_of": "2026-12-27",
  "pending": false,
  "fx_used": {
-  "usd_per_eur": 1.0695,
-  "date": "2026-12-24",
+  "usd_per_eur": 1.0677,
+  "date": "2026-12-28",
   "source": "ECB eurofxref-daily"
  },
  "note": "Amazon US gross sales per day in USD, typed into the sheet from Seller Central > Business Reports, converted at the ECB reference rate on the day the portal refreshed. No rows yet = no number shown; nothing is estimated.",
  "by_period": {
   "7d": {
-   "orders": 18,
-   "sales_usd": 671.45,
-   "sales_eur": 627.82,
-   "days_covered": 2,
+   "orders": 45,
+   "sales_usd": 1578.19,
+   "sales_eur": 1478.12,
+   "days_covered": 6,
    "days_total": 7
   },
   "30d": {
-   "orders": 122,
-   "sales_usd": 4383.26,
-   "sales_eur": 4098.42,
-   "days_covered": 25,
+   "orders": 161,
+   "sales_usd": 5719.79,
+   "sales_eur": 5357.12,
+   "days_covered": 29,
    "days_total": 30
   },
   "thismonth": {
-   "orders": 118,
-   "sales_usd": 4318.46,
-   "sales_eur": 4037.83,
-   "days_covered": 22,
-   "days_total": 27
+   "orders": 158,
+   "sales_usd": 5689.94,
+   "sales_eur": 5329.16,
+   "days_covered": 27,
+   "days_total": 28
   },
   "90d": {
-   "orders": 482,
-   "sales_usd": 22162.01,
-   "sales_eur": 20721.87,
-   "days_covered": 85,
+   "orders": 515,
+   "sales_usd": 23218.84,
+   "sales_eur": 21746.64,
+   "days_covered": 89,
    "days_total": 90
   },
   "yesterday": {
@@ -673,7 +708,7 @@
  "sheet_id": "1BhaN6Xq8_K41ufkE0ypeU6CA-HLKbpgVBmd_leEmwx0",
  "source_mix": {
   "spapi": 0,
-  "sheet": 89
+  "sheet": 94
  },
- "sheet_read_at": "2026-12-28T05:15:37+00:00"
+ "sheet_read_at": "2026-12-29T05:16:02+00:00"
 }
