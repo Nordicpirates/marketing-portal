@@ -31,7 +31,8 @@ write. Commit, push, and let the webhook deploy.
    The daily file is 30 days, so this is the 90-day figure.
 3. Shopify per day, from 90 days back: `python3 scripts/shopify_daily.py <since> <out.json>` run
    through `gate vault exec --env CID=Shopify_client_ID --env CS=SHOPIFYFULL -- ...`. Stockholm
-   days, cancelled orders skipped, EUR, with `by_country` per day.
+   days, cancelled orders skipped, EUR (Loyative books its orders in SEK: converted at the
+   `currency_note` rate, any other currency stops the run), with `by_country` per day.
 4. Google Ads, 90 days back to yesterday: `gate gads campaign-metrics --customer 7166732500
    --start <since> --end <yesterday> > gads.json`. Rows carry the day, so one pull serves every
    window.

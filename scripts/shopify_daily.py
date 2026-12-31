@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Shopify orders per Stockholm day (EUR, cancelled skipped). Run through gate vault exec, see docs/DAILY-REFRESH.md."""
-import json,os,sys,urllib.request,urllib.parse,time
+import json,os,re,sys,urllib.request,urllib.parse,time
 from datetime import datetime,timezone
 from zoneinfo import ZoneInfo
 SHOP='2b988c-3.myshopify.com'
@@ -26,16 +26,22 @@ while True:
     after=o['pageInfo']['endCursor']; time.sleep(.4)
 tz=ZoneInfo('Europe/Stockholm'); days={}
 cur=set()
+# Loyative books its orders in SEK in a EUR store; use the page's own rate so every figure agrees.
+SEK=float(re.search(r'([0-9.]+) SEK/EUR',json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','data','snapshot.json')))['currency_note']).group(1))
+def to_eur(m):
+    if m['currencyCode']=='EUR': return float(m['amount'])
+    if m['currencyCode']=='SEK': return float(m['amount'])/SEK
+    sys.exit(f"an order is in {m['currencyCode']}, no rate for it; nothing written")
 for n in rows:
     if n.get('cancelledAt'): continue
     dt=datetime.fromisoformat(n['createdAt'].replace('Z','+00:00')).astimezone(tz)
-    k=dt.strftime('%Y-%m-%d'); m=n['currentTotalPriceSet']['shopMoney']; cur.add(m['currencyCode'])
+    k=dt.strftime('%Y-%m-%d'); m=n['currentTotalPriceSet']['shopMoney']; cur.add(m['currencyCode']); amt=to_eur(m)
     e=days.setdefault(k,{'date':k,'orders':0,'revenue_eur':0.0})
-    e['orders']+=1; e['revenue_eur']+=float(m['amount'])
+    e['orders']+=1; e['revenue_eur']+=amt
     # shipping country, else billing; the portal's per-country table is built from this
     ad=n.get('shippingAddress') or n.get('billingAddress') or {}
     c=e.setdefault('by_country',{}).setdefault(ad.get('countryCodeV2') or '??',{'name':ad.get('country') or 'Unknown','orders':0,'revenue_eur':0.0})
-    c['orders']+=1; c['revenue_eur']+=float(m['amount'])
+    c['orders']+=1; c['revenue_eur']+=amt
 for e in days.values():
     e['revenue_eur']=round(e['revenue_eur'],2)
     for c in e.get('by_country',{}).values(): c['revenue_eur']=round(c['revenue_eur'],2)
