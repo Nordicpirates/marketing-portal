@@ -45,8 +45,8 @@ const PERIODS = SNAPSHOT.periods as any[];
 /** The shared module's own day formatter, so the test does not re-implement it. */
 const F_SHORT = freshness().short as (iso: string) => string;
 
-/** The single-day period, whichever one it is today. */
-const ONE_DAY = PERIODS.find((p) => p.days === 1);
+/** Yesterday, by id: on the 2nd of a month, month to date is one day long as well. */
+const ONE_DAY = PERIODS.find((p) => p.id === "yesterday");
 
 describe("period toggle", () => {
   test("offers every period in the snapshot, in snapshot order", async () => {
@@ -56,6 +56,7 @@ describe("period toggle", () => {
 
   test("the one-day period is offered last, after the long windows", async () => {
     expect(ONE_DAY).toBeDefined();
+    expect(ONE_DAY.days).toBe(1);
     const page = await loadPage();
     const presets = page.presets();
     expect(presets).toHaveLength(PERIODS.length);
